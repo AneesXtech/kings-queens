@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Kings &amp; Queens Fine Fragrances | Australian Haute Parfumerie</title>
   <meta name="description"
-    content="Where Luxury and Elegance Meet in Every Drop. Royal Extrait de Parfum by Kings &amp; Queens Fine Fragrance.">
+    content="Where Luxury and Elegance Meet in Every Drop. Royal Pure Extract by Kings &amp; Queens Fine Fragrance.">
   
   <!-- Favicon & App Icons -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -987,6 +987,27 @@
       font-size: 13px
     }
 
+    .cd-lbl {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gd);
+      background: rgba(212, 175, 55, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 3px;
+      padding: 3px 8px;
+    }
+
+    .qv-opt-note {
+      font-size: 13px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.78);
+      margin-top: 2px;
+    }
+
     .cd .btn {
       margin-top: auto;
       padding: 12px
@@ -1631,26 +1652,6 @@
       .fg {
         grid-template-columns: 1fr
       }
-    }
-
-    .wa {
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      z-index: 1050;
-      width: 52px;
-      height: 52px;
-      border-radius: 50%;
-      background: #25D366;
-      display: grid;
-      place-items: center;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, .5)
-    }
-
-    .wa svg {
-      width: 28px;
-      height: 28px;
-      fill: #fff
     }
 
     .toast {
@@ -2305,34 +2306,6 @@
       transform: scale(1.05);
     }
 
-    /* WhatsApp Floating Chat Icon */
-    .wa-float {
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      width: 54px;
-      height: 54px;
-      background: #25D366;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
-      z-index: 1050;
-      cursor: pointer;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .wa-float:hover {
-      transform: scale(1.1);
-      box-shadow: 0 8px 26px rgba(37, 211, 102, 0.6);
-    }
-
-    .wa-float svg {
-      width: 30px;
-      height: 30px;
-      fill: #fff;
-    }
-
 
     /* Shopify-style Mobile Footer Accordion */
     .ft-acc-btn {
@@ -2675,13 +2648,22 @@
       transform: scale(1.08);
     }
 
-    .kc .row {
+    .al-nav button:disabled {
+      opacity: 0.32;
+      pointer-events: none;
+      cursor: default;
+      transform: none;
+    }
+
+    .kc .row,
+    .row#kr {
       display: flex;
-      gap: 12px;
+      gap: 0 !important;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
       scrollbar-width: none;
-      padding: 4px 2px 10px;
+      padding: 0 !important;
     }
 
     .kc .row::-webkit-scrollbar {
@@ -2689,15 +2671,18 @@
     }
 
     .uc {
-      flex: 0 0 230px;
+      flex: 0 0 100% !important;
+      width: 100% !important;
+      min-width: 100%;
       scroll-snap-align: start;
+      scroll-snap-stop: always;
       background: #14120F;
       border: 1px solid rgba(201, 168, 76, 0.25);
       border-radius: 4px;
       padding: 12px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
       box-sizing: border-box;
     }
 
@@ -2707,26 +2692,27 @@
 
     .uc-top {
       display: flex;
-      gap: 10px;
+      gap: 14px;
       align-items: center;
     }
 
     .uc-img-box {
-      width: 58px;
-      height: 58px;
-      background: #ffffff;
-      border-radius: 8px;
-      display: grid;
-      place-items: center;
-      padding: 4px;
+      width: 88px !important;
+      height: 112px !important;
+      background: #0B0806 !important;
+      border: 1px solid var(--ln) !important;
+      border-radius: 6px !important;
+      overflow: hidden !important;
+      padding: 0 !important;
       flex-shrink: 0;
     }
 
     .uc-img-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      display: block;
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: center bottom !important;
+      display: block !important;
     }
 
     .uc-meta {
@@ -2739,10 +2725,17 @@
       font-size: 13px;
       font-weight: 600;
       color: #fff;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: normal;
+      overflow: visible;
+      line-height: 1.25;
       margin: 0 0 4px;
+    }
+
+    .uc-opt {
+      font-family: 'Poppins', sans-serif;
+      font-size: 12px;
+      color: rgba(244, 234, 211, 0.72);
+      margin-bottom: 6px;
     }
 
     .uc-price b {
@@ -3603,6 +3596,7 @@
 
     .qv-sizes {
       display: flex;
+      flex-wrap: wrap;
       gap: 10px;
     }
 
@@ -4435,7 +4429,7 @@
     
     /* cart + "You may also like": keep text readable, image tiles champagne */
     .uc-top { background: transparent !important; }
-    .uc-img-box { border-radius: 4px !important; }
+    .uc-img-box { border-radius: 6px !important; }
     .uc-title, .uc-meta p { color: var(--cream) !important; text-shadow: none !important; }
     .uc-price b, .uc-meta b { color: var(--gd2) !important; }
     .ci img { mix-blend-mode: normal !important; border: 1px solid var(--ln); border-radius: 4px; }
@@ -4455,8 +4449,8 @@
     .kqh picture { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
     .kqh-img { position: absolute; right: 0; top: 0; width: 100%; height: 100%; object-fit: contain; object-position: right center; }
     .kqh::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, rgba(9,7,5,0.92) 0%, rgba(9,7,5,0.80) 24%, rgba(9,7,5,0.35) 38%, transparent 52%); }
-    .kqh::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(ellipse 50% 70% at 0% 50%, rgba(188,143,69,.18), transparent 70%); }
-    .kqh-txt { position: absolute; z-index: 2; left: clamp(28px, 4.5vw, 64px); top: 50%; transform: translateY(-50%); width: 40% !important; max-width: 40% !important; }
+    .kqh::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(ellipse 46% 65% at 0% 50%, rgba(188,143,69,.08), transparent 70%); }
+    .kqh-txt { position: absolute; z-index: 2; left: clamp(28px, 4.5vw, 64px); top: 50%; transform: translateY(-50%); width: 40% !important; max-width: 40% !important; text-shadow: 0 2px 16px rgba(0,0,0,0.85); }
     .kqh-txt small { display: block; font: 600 11px 'Manrope', sans-serif; letter-spacing: .42em; text-transform: uppercase; color: #E2BE68; margin-bottom: 14px; }
     .kqh-txt h2 { font-family: 'Cormorant Garamond', Georgia, serif !important; font-weight: 600 !important; font-size: clamp(30px, 3.8vw, 56px) !important; line-height: 1.06 !important; color: #F4EAD3 !important; letter-spacing: .01em !important; margin-bottom: 14px; }
     .kqh-txt h2::after { content: ""; display: block; width: 180px; height: 12px; margin-top: 14px; background: var(--orn) left center / contain no-repeat; }
@@ -4492,8 +4486,8 @@
     .fs-mob-img-hero { height: 340px !important; }
     .fs-mob-img-hero img { width: 100% !important; height: 100% !important; max-width: none !important; max-height: none !important; object-fit: cover !important; mix-blend-mode: normal !important; background: transparent !important; }
     .fs-big { color: rgba(255,255,255,.07) !important; }
-    .uc-img-box { background: #0B0806 !important; padding: 0 !important; overflow: hidden; }
-    .uc-img-box img { object-fit: cover !important; mix-blend-mode: normal !important; }
+    .uc-img-box { background: #0B0806 !important; padding: 0 !important; overflow: hidden !important; border: 1px solid var(--ln) !important; width: 88px !important; height: 112px !important; }
+    .uc-img-box img { width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center bottom !important; mix-blend-mode: normal !important; }
     .ci img { object-fit: cover !important; padding: 0 !important; }
     
   
@@ -4514,13 +4508,13 @@
       inset: 0;
       z-index: 1;
       pointer-events: none;
-      background: linear-gradient(90deg, rgba(9,7,5,0.94) 0%, rgba(9,7,5,0.85) 24%, rgba(9,7,5,0.35) 38%, transparent 52%) !important;
+      background: linear-gradient(90deg, rgba(6,5,4,0.98) 0%, rgba(6,5,4,0.96) 28%, rgba(6,5,4,0.86) 40%, rgba(6,5,4,0.48) 50%, rgba(6,5,4,0.12) 58%, transparent 64%) !important;
     }
   
     @media (max-width: 999px) {
       .hero { aspect-ratio: 4/5.5 !important; max-height: 82vh !important; min-height: 480px !important; }
       .hero .sl .kqh-img, .kqh picture img { width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center top !important; }
-      .kqh::before { background: linear-gradient(180deg, rgba(9,7,5,0) 0%, rgba(9,7,5,0) 42%, rgba(9,7,5,.85) 68%, #090705 82%, #090705 100%) !important; }
+      .kqh::before { background: linear-gradient(180deg, rgba(6,5,4,0) 0%, rgba(6,5,4,0) 40%, rgba(6,5,4,0.58) 56%, rgba(6,5,4,0.92) 70%, #060504 82%, #060504 100%) !important; }
       .kqh-txt { width: 100% !important; max-width: 100% !important; left: 0; right: 0; top: auto; bottom: 0; transform: none; text-align: center; padding: 0 20px 36px !important; }
       .kqh-txt small { margin-bottom: 8px; }
       .kqh-txt h2 { font-size: clamp(26px, 6.2vw, 36px) !important; margin-bottom: 8px; }
@@ -4532,7 +4526,7 @@
 
 <body>
 
-  <div class="ann"><a href="#shop" onclick="tab('him')">ROYAL LUXURY EXTRAIT 40% · DISCOVER KINGS &amp; QUEENS</a></div>
+  <div class="ann"><a href="#shop" onclick="tab('him')">ROYAL LUXURY PURE EXTRACT ELEMENTS · DISCOVER KINGS &amp; QUEENS</a></div>
 
   <div class="hw">
     <header class="hd" id="hd">
@@ -4563,7 +4557,7 @@
         </div>
         <div class="sd" id="sd">
           <form class="sf" onsubmit="event.preventDefault();search($('sq').value)"><input id="sq" type="search"
-              placeholder="Search King’s Gold, Sapphire, Ruby…"><button aria-label="Search"><svg viewBox="0 0 24 24">
+              placeholder="Search King’s Gold, Diamond, Ruby…"><button aria-label="Search"><svg viewBox="0 0 24 24">
                 <circle cx="11" cy="11" r="8" />
                 <path d="M21 21l-4.3-4.3" />
               </svg></button></form>
@@ -4602,7 +4596,7 @@
     <a class="l" href="#shop" onclick="drawer(false);tab('him')">MEN</a>
     <a class="l" href="#story" onclick="drawer(false)">ABOUT</a>
     <a class="l" href="#contact" onclick="drawer(false)">CONTACT US</a>
-    <div class="dr-f">Royal Extrait 40% · Fine Fragrance
+    <div class="dr-f">Royal Luxury · Pure Extract Elements
     </div>
   </nav>
 
@@ -4611,8 +4605,8 @@
     <a class="sl on" href="#shop" onclick="tab('him')" aria-label="Kings Collection - For Him">
       <div class="kqh">
         <picture>
-          <source media="(max-width: 999px)" srcset="asset/hero-kings-mobile.webp">
-          <img class="kqh-img" src="asset/hero-kings.webp" alt="King’s Gold, King’s Silver and King’s Bronze in a palace hall" fetchpriority="high">
+          <source media="(max-width: 999px)" srcset="asset/updated%20images/Hero%20Banner%20for%20Him%20mobile.webp">
+          <img class="kqh-img" src="asset/updated images/Hero Banner for Him.webp" alt="King’s Gold, King’s Silver and King’s Bronze in a palace hall" fetchpriority="high">
         </picture>
         <div class="kqh-txt">
           <small>The Kings Collection</small>
@@ -4626,12 +4620,12 @@
     <a class="sl" href="#shop" onclick="tab('her')" aria-label="Queens Collection - For Her">
       <div class="kqh">
         <picture>
-          <source media="(max-width: 999px)" srcset="asset/hero-queens-mobile.webp">
-          <img class="kqh-img" src="asset/hero-queens.webp" alt="Queen’s Sapphire, Queen’s Ruby and Queen’s Emerald in a palace hall" loading="lazy">
+          <source media="(max-width: 999px)" srcset="asset/updated%20images/Hero%20Banner%20for%20her%20mobile.webp">
+          <img class="kqh-img" src="asset/updated images/Hero Banner for Her.webp" alt="Queen’s Diamond, Queen’s Ruby and Queen’s Emerald in a palace hall" loading="lazy">
         </picture>
         <div class="kqh-txt">
           <small>The Queens Collection</small>
-          <h2>Sapphire &middot; Ruby &middot; Emerald</h2>
+          <h2>Diamond &middot; Ruby &middot; Emerald</h2>
           <p>Iconic scents you crave. Jewel-toned glass, made for her.</p>
           <span class="btn">Shop For Her</span>
         </div>
@@ -4657,11 +4651,11 @@
     </div>
     <div class="collection-grid">
       <a class="collection-item" href="#shop" onclick="tab('him')" aria-label="Kings Collection - For Him">
-        <img src="asset/collection-kings-trio.webp" alt="Kings Gold, Silver and Bronze fragrances" loading="lazy">
+        <img src="asset/updated images/Mens Collection Banner.webp" alt="Kings Gold, Silver and Bronze fragrances" loading="lazy">
         <div class="kqc-txt"><small>For Him</small><h3>The Kings</h3><p>Bold scents that make a statement.</p><span>Explore Kings &rarr;</span></div>
       </a>
       <a class="collection-item" href="#shop" onclick="tab('her')" aria-label="Queens Collection - For Her">
-        <img src="asset/collection-queens-trio.webp" alt="Queens Sapphire, Ruby and Emerald fragrances" loading="lazy">
+        <img src="asset/updated images/Woomen Collection Banner.webp" alt="Queens Diamond, Ruby and Emerald fragrances" loading="lazy">
         <div class="kqc-txt"><small>For Her</small><h3>The Queens</h3><p>Iconic scents you crave.</p><span>Explore Queens &rarr;</span></div>
       </a>
     </div>
@@ -4672,8 +4666,8 @@
     <div class="wrap">
       <header class="fh" style="text-align:center;margin-bottom:30px;">
         <small
-          style="font-family:'Manrope',sans-serif;letter-spacing:0.22em;color:#BC8F45;font-weight:700;text-transform:uppercase;">Extrait
-          de Parfum · 40% Concentration</small>
+          style="font-family:'Manrope',sans-serif;letter-spacing:0.22em;color:#BC8F45;font-weight:700;text-transform:uppercase;">Pure
+          Extract Eau de Parfum</small>
         <h2
           style="font-family:'Manrope',sans-serif;font-weight:700;font-size:clamp(28px,4vw,44px);letter-spacing:0.02em;margin-top:10px;color:#FFFFFF;">
           The Royal Fragrance Collection</h2>
@@ -4705,7 +4699,7 @@
   </section>
 
   <!-- ============================================================
-    FIND YOUR SIGNATURE: Six fragrances. One for every royal.
+    FIND YOUR SIGNATURE: Six fragrances. One for every royal occasion.
     Desktop: Full-Width 50/50 Stage with Pinned Scroll Tabs
     Mobile: Smooth Horizontal Touch-Swipe Slider
   ============================================================ -->
@@ -4713,23 +4707,23 @@
   <section class="fs" id="find-your-signature" aria-labelledby="fs-h">
     <header class="fs-hd">
       <span class="fs-eb">Find your signature</span>
-      <h2 id="fs-h">Six fragrances. One for every royal.</h2>
+      <h2 id="fs-h">Six fragrances. One for every royal occasion.</h2>
     </header>
 
     <!-- Desktop Sticky 50/50 Stage -->
     <div class="fs-track" id="fs-track">
       <div class="fs-stage">
         <div class="fs-img">
-          <img src="asset/bottle-kings-gold.webp" alt="King’s Gold fragrance bottle" class="on" data-i="0">
-          <img src="asset/bottle-kings-silver.webp" alt="King’s Silver fragrance bottle" class="" loading="lazy"
+          <img src="asset/updated images/bottle-kings-gold.webp" alt="King’s Gold fragrance bottle" class="on" data-i="0">
+          <img src="asset/updated images/bottle-kings-silver.webp" alt="King’s Silver fragrance bottle" class="" loading="lazy"
             data-i="1">
-          <img src="asset/bottle-kings-bronze.webp" alt="King’s Bronze fragrance bottle" class="" loading="lazy"
+          <img src="asset/updated images/bottle-kings-bronze.webp" alt="King’s Bronze fragrance bottle" class="" loading="lazy"
             data-i="2">
-          <img src="asset/bottle-queens-sapphire.webp" alt="Queen’s Sapphire fragrance bottle" class="" loading="lazy"
+          <img src="asset/updated images/bottle-queens-diamond.webp" alt="Queen’s Diamond fragrance bottle" class="" loading="lazy"
             data-i="3">
-          <img src="asset/bottle-queens-emerald.webp" alt="Queen’s Emerald fragrance bottle" class="" loading="lazy"
+          <img src="asset/updated images/bottle-queens-emerald.webp" alt="Queen’s Emerald fragrance bottle" class="" loading="lazy"
             data-i="4">
-          <img src="asset/bottle-queens-ruby.webp" alt="Queen’s Ruby fragrance bottle" class="" loading="lazy"
+          <img src="asset/updated images/bottle-queens-ruby.webp" alt="Queen’s Ruby fragrance bottle" class="" loading="lazy"
             data-i="5">
           <span class="fs-big" id="fs-big" aria-hidden="true">01</span>
         </div>
@@ -4748,7 +4742,7 @@
                     fragrance for the man who leads with quiet confidence.</p>
                   <div style="display:flex;gap:12px;align-items:center;">
                     <button class="fs-btn"
-                      onclick="addItem('King’s Gold', 99.95, 129.95, 'asset/bottle-kings-gold.webp', '100ml')">BUY NOW
+                      onclick="addItem('King’s Gold', 120, 'asset/updated images/bottle-kings-gold.webp', '100ml')">BUY NOW
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
                         style="vertical-align:middle;margin-left:4px;">
@@ -4776,7 +4770,7 @@
                     who values precision over show. Refined and understated.</p>
                   <div style="display:flex;gap:12px;align-items:center;">
                     <button class="fs-btn"
-                      onclick="addItem('King’s Silver', 99.95, 129.95, 'asset/bottle-kings-silver.webp', '100ml')">BUY
+                      onclick="addItem('King’s Silver', 120, 'asset/updated images/bottle-kings-silver.webp', '100ml')">BUY
                       NOW <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
                         style="vertical-align:middle;margin-left:4px;">
@@ -4804,7 +4798,7 @@
                     commanding presence. Rich without excess.</p>
                   <div style="display:flex;gap:12px;align-items:center;">
                     <button class="fs-btn"
-                      onclick="addItem('King’s Bronze', 99.95, 129.95, 'asset/bottle-kings-bronze.webp', '100ml')">BUY
+                      onclick="addItem('King’s Bronze', 120, 'asset/updated images/bottle-kings-bronze.webp', '100ml')">BUY
                       NOW <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
                         style="vertical-align:middle;margin-left:4px;">
@@ -4817,21 +4811,21 @@
               </div>
             </div>
           </div>
-          <!-- 04 Queen's Sapphire -->
+          <!-- 04 Queen's Diamond -->
           <div class="fs-item" role="presentation" data-i="3" data-c="#2F63C4">
-            <button class="fs-tab" role="tab" id="fs-t-queens-sapphire" aria-selected="false"
-              aria-controls="fs-p-queens-sapphire" tabindex="-1" type="button">
-              <span class="fs-num" aria-hidden="true">04</span><span class="fs-nm">Queen’s Sapphire</span>
+            <button class="fs-tab" role="tab" id="fs-t-queens-diamond" aria-selected="false"
+              aria-controls="fs-p-queens-diamond" tabindex="-1" type="button">
+              <span class="fs-num" aria-hidden="true">04</span><span class="fs-nm">Queen’s Diamond</span>
             </button>
             <div class="fs-pw">
-              <div class="fs-pn" role="tabpanel" id="fs-p-queens-sapphire" aria-labelledby="fs-t-queens-sapphire"
+              <div class="fs-pn" role="tabpanel" id="fs-p-queens-diamond" aria-labelledby="fs-t-queens-diamond"
                 tabindex="0">
                 <div class="fs-pi">
                   <span class="fs-lb">For her</span>
-                  <p>A fragrance of royal beauty, strength and grace. Queen’s Sapphire is held in deep sapphire-blue glass with a gold cap, for the woman who carries herself with calm authority.</p>
+                  <p>A fragrance of royal beauty, strength and grace. Queen’s Diamond is held in deep sapphire-blue glass with a gold cap, for the woman who carries herself with calm authority.</p>
                   <div style="display:flex;gap:12px;align-items:center;">
                     <button class="fs-btn"
-                      onclick="addItem('Queen’s Sapphire', 99.95, 129.95, 'asset/bottle-queens-sapphire.webp', '100ml')">BUY
+                      onclick="addItem('Queen’s Diamond', 120, 'asset/updated images/bottle-queens-diamond.webp', '100ml')">BUY
                       NOW <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
                         style="vertical-align:middle;margin-left:4px;">
@@ -4858,7 +4852,7 @@
                   <p>A fragrance of timeless luxe, mystique and poise. Queen’s Emerald glows emerald-green beneath its gold cap, for the woman who is elegant, self-assured and a little mysterious.</p>
                   <div style="display:flex;gap:12px;align-items:center;">
                     <button class="fs-btn"
-                      onclick="addItem('Queen’s Emerald', 99.95, 129.95, 'asset/bottle-queens-emerald.webp', '100ml')">BUY
+                      onclick="addItem('Queen’s Emerald', 120, 'asset/updated images/bottle-queens-emerald.webp', '100ml')">BUY
                       NOW <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
                         style="vertical-align:middle;margin-left:5px;">
@@ -4884,7 +4878,7 @@
                   <p>A fragrance of timeless luxe, mystique and poise. Queen’s Ruby is cut in rich ruby-red glass with a polished silver cap, for the woman who is bold without being loud.</p>
                   <div style="display:flex;gap:12px;align-items:center;">
                     <button class="fs-btn"
-                      onclick="addItem('Queen’s Ruby', 99.95, 129.95, 'asset/bottle-queens-ruby.webp', '100ml')">BUY
+                      onclick="addItem('Queen’s Ruby', 120, 'asset/updated images/bottle-queens-ruby.webp', '100ml')">BUY
                       NOW <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
                         style="vertical-align:middle;margin-left:5px;">
@@ -4924,7 +4918,7 @@
         <div class="fs-mob-img-hero">
           <span class="fs-mob-badge-top" id="fsMobCardTag">For Him</span>
           <span class="fs-mob-step-top" id="fsMobCardStep">01 / 03</span>
-          <img id="fsMobCardImg" src="asset/bottle-kings-gold.webp" alt="King’s Gold">
+          <img id="fsMobCardImg" src="asset/updated images/bottle-kings-gold.webp" alt="King’s Gold">
         </div>
         <div class="fs-mob-body">
           <h3 class="fs-mob-title" id="fsMobCardTitle">King’s Gold</h3>
@@ -4972,11 +4966,12 @@
       <div class="fs-story-content">
         <span class="fs-eb" style="align-self:flex-start;">The Royal Atelier</span>
         <h2>Discover the House</h2>
-        <p class="fs-story-lead">Western Australia. Worn everywhere.</p>
-        <p>Every bottle is made by hand in small, bespoke batches by our founder, Hossam Hamida. We choose fine
-          fragrance oils for depth, richness and presence, then crown every bottle as a mark of true distinction.</p>
+        <p class="fs-story-lead">Australia. Worn everywhere.</p>
+        <p>Every bottle is made by hand in small, bespoke batches by our company founder. We choose fine
+          fragrance oils for depth, richness and presence, then crown every bottle as a mark of true distinction, elegance, and luxury.</p>
         <p>Kings &amp; Queens is crafted for those who lead with quiet confidence and unapologetic
           luxury.</p>
+        <p>More than a fragrance, a legacy.</p>
         <div style="margin-top:20px;">
           <a class="fs-btn" href="#shop" onclick="tab('him')">Explore The Collection</a>
         </div>
@@ -4993,7 +4988,7 @@
     <div class="wrap">
       <header class="fh"><small>The Royal Standard</small>
         <h2>Crafted to be remembered.</h2>
-        <p>Patience, craft and a touch of royalty, bottled in Perth for those who refuse the ordinary.</p>
+        <p>Patience, craft and a touch of royalty, bottled in Australia for those who refuse mediocrity.</p>
       </header>
       <div class="ft">
         <article class="fc">
@@ -5029,7 +5024,7 @@
           </div>
           <div>
             <h3>Signature Presentation</h3>
-            <p>Every bottle carries the KQ monogram, a mark of true distinction.</p>
+            <p>Every bottle carries the KQ monogram, a mark of true distinction, elegance, and luxury.</p>
           </div>
         </article>
         <article class="fc">
@@ -5039,11 +5034,11 @@
                 <path d="M6 3h12l4 6-10 12L2 9z"></path>
                 <path d="M11 3L8 9l4 12 4-12-3-6"></path>
                 <path d="M2 9h20"></path>
-              </svg></div><span>Extrait 04</span>
+              </svg></div><span>Pure Extract 04</span>
           </div>
           <div>
             <h3>Six Original Fragrances</h3>
-            <p>Three for Kings, three for Queens, each in 50ml and 100ml.</p>
+            <p>Choose from single 100ml bottles (A$120), a Complete Set of all three 100ml bottles (A$360), or a Carry-On 3-Pack of three 5ml sprayers (A$75), available for both Kings and Queens.</p>
           </div>
         </article>
       </div>
@@ -5119,7 +5114,7 @@
                 <span class="rm-tp-date">2 days ago</span>
               </div>
               <h4>King’s Gold is absolute perfection</h4>
-              <p>The 40% Extrait concentration is unreal. Sprayed it in Perth in the morning and by evening dinner the
+              <p>The concentration is unreal. Sprayed it in the morning and by evening dinner the
                 sillage was still radiant. Compliments everywhere.</p>
               <div class="rm-tp-user">
                 <div class="rm-tp-av">DM</div>
@@ -5131,7 +5126,7 @@
                       <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm-1.5 14.5l-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z">
                       </path>
                     </svg>
-                    Verified · Perth, WA
+                    Verified Buyer, Australia
                   </small>
                 </div>
               </div>
@@ -5158,8 +5153,8 @@
                 </div>
                 <span class="rm-tp-date">1 week ago</span>
               </div>
-              <h4>Queen’s Sapphire is pure royalty</h4>
-              <p>Rich, intoxicating, and distinctly opulent. The sapphire flacon looks like a jewel on my vanity. Best
+              <h4>Queen’s Diamond is pure royalty</h4>
+              <p>Rich, intoxicating, and distinctly opulent. The blue flacon looks like a jewel on my vanity. Best
                 Australian artisan fragrance I have ever encountered.</p>
               <div class="rm-tp-user">
                 <div class="rm-tp-av">SL</div>
@@ -5339,14 +5334,14 @@
     /* Brand New Luxury Mobile Fragrance Deck Logic */
     const royalCatalog = {
       him: [
-        { id: 101, title: "King’s Gold", tag: "For Him", notes: "Warm Radiant Amber · Royal Musk", desc: "Warm, radiant and made to be noticed. A brushed-gold flacon with a faceted cap, for the man who leads with quiet confidence.", img: "asset/bottle-kings-gold.webp", price: 59.95, compare: 74.95 },
-        { id: 102, title: "King’s Silver", tag: "For Him", notes: "Faceted Citrus · Crisp Vetiver", desc: "Cool, clear and composed. Polished silver glass beneath a faceted cap, for the man who values precision over show.", img: "asset/bottle-kings-silver.webp", price: 59.95, compare: 74.95 },
-        { id: 103, title: "King’s Bronze", tag: "For Him", notes: "Deep Agarwood · Warm Smoke", desc: "Deep, warm and grounded. King’s Bronze glows in warm copper-bronze, for the man with a steady, commanding presence.", img: "asset/bottle-kings-bronze.webp", price: 59.95, compare: 74.95 }
+        { id: 101, title: "King’s Gold", tag: "For Him", notes: "Warm Radiant Amber · Royal Musk", desc: "Warm, radiant and made to be noticed. A brushed-gold flacon with a faceted cap, for the man who leads with quiet confidence.", img: "asset/updated images/bottle-kings-gold.webp", price: 120 },
+        { id: 102, title: "King’s Silver", tag: "For Him", notes: "Faceted Citrus · Crisp Vetiver", desc: "Cool, clear and composed. Polished silver glass beneath a faceted cap, for the man who values precision over show.", img: "asset/updated images/bottle-kings-silver.webp", price: 120 },
+        { id: 103, title: "King’s Bronze", tag: "For Him", notes: "Deep Agarwood · Warm Smoke", desc: "Deep, warm and grounded. King’s Bronze glows in warm copper-bronze, for the man with a steady, commanding presence.", img: "asset/updated images/bottle-kings-bronze.webp", price: 120 }
       ],
       her: [
-        { id: 201, title: "Queen’s Sapphire", tag: "For Her", notes: "Luminous Floral · Rare Woods", desc: "A fragrance of royal beauty, strength and grace. Deep sapphire-blue glass with a gold cap, for the woman who carries calm authority.", img: "asset/bottle-queens-sapphire.webp", price: 59.95, compare: 74.95 },
-        { id: 203, title: "Queen’s Emerald", tag: "For Her", notes: "Mystic Luxe · Velvety Green", desc: "Timeless luxe, mystique and poise. Glows emerald-green beneath its gold cap, for the woman who is self-assured and mysterious.", img: "asset/bottle-queens-emerald.webp", price: 59.95, compare: 74.95 },
-        { id: 202, title: "Queen’s Ruby", tag: "For Her", notes: "Ruby Rose · Sultry Vanilla", desc: "Rich ruby-red glass with a polished silver cap, for the woman who is bold without being loud. An unforgettable, magnetic presence.", img: "asset/bottle-queens-ruby.webp", price: 59.95, compare: 74.95 }
+        { id: 201, title: "Queen’s Diamond", tag: "For Her", notes: "Luminous Floral · Rare Woods", desc: "A fragrance of royal beauty, strength and grace. Deep sapphire-blue glass with a gold cap, for the woman who carries calm authority.", img: "asset/updated images/bottle-queens-diamond.webp", price: 120 },
+        { id: 203, title: "Queen’s Emerald", tag: "For Her", notes: "Mystic Luxe · Velvety Green", desc: "Timeless luxe, mystique and poise. Glows emerald-green beneath its gold cap, for the woman who is self-assured and mysterious.", img: "asset/updated images/bottle-queens-emerald.webp", price: 120 },
+        { id: 202, title: "Queen’s Ruby", tag: "For Her", notes: "Ruby Rose · Sultry Vanilla", desc: "Rich ruby-red glass with a polished silver cap, for the woman who is bold without being loud. An unforgettable, magnetic presence.", img: "asset/updated images/bottle-queens-ruby.webp", price: 120 }
       ]
     };
 
@@ -5409,7 +5404,7 @@
 
     function fsMobCardBuy() {
       const cur = royalCatalog[fsMobCurrentGender][fsMobCurrentIndex];
-      addItem(cur.title, cur.price, cur.compare, cur.img, '50ml');
+      addItem(cur.title, 120, cur.img, '100ml');
     }
 
     // Touch swipe listener for mobile deck
@@ -5442,7 +5437,7 @@
               offer?</span><i class="c"></i></button>
           <div class="a">
             <div>
-              <p>Every fragrance comes in 50ml (A$59.95) and 100ml (A$99.95).</p>
+              <p>Choose from single 100ml bottles (A$120), a Complete Set of all three 100ml bottles (A$360), or a Carry-On 3-Pack of three 5ml sprayers (A$75), available for both Kings and Queens.</p>
             </div>
           </div>
         </div>
@@ -5458,7 +5453,7 @@
               offer?</span><i class="c"></i></button>
           <div class="a">
             <div>
-              <p>Six original fragrances: King’s Gold, King’s Silver and King’s Bronze for him, and Queen’s Sapphire,
+              <p>Six original fragrances: King’s Gold, King’s Silver and King’s Bronze for him, and Queen’s Diamond,
                 Queen’s Emerald and Queen’s Ruby for her.</p>
             </div>
           </div>
@@ -5467,8 +5462,7 @@
               fragrances?</span><i class="c"></i></button>
           <div class="a">
             <div>
-              <p>Every fragrance is an original formulation, handcrafted in small batches by our founder,
-                Hossam Hamida.</p>
+              <p>Every fragrance is an original formulation, handcrafted in small batches by our company founder.</p>
             </div>
           </div>
         </div>
@@ -5476,7 +5470,7 @@
               made?</span><i class="c"></i></button>
           <div class="a">
             <div>
-              <p>Handcrafted in Western Australia.</p>
+              <p>Handcrafted in Australia.</p>
             </div>
           </div>
         </div>
@@ -5488,8 +5482,6 @@
     <div class="fg">
       <div class="ft-brand">
         <img src="asset/logo.png" alt="Kings &amp; Queens" style="height:80px;margin-bottom:18px">
-        <b>Address:</b>
-        <p class="v"> Perth, Western Australia</p>
         <b>Email:</b>
         <p class="v"><a href="mailto:info@kingsandqueensfragrances.com">info@kingsandqueensfragrances.com</a></p>
         <b>Phone:</b>
@@ -5556,12 +5548,6 @@
           style="height:26px;vertical-align:middle;object-fit:contain;border-radius:3px;"></span></div>
   </footer>
 
-  <a class="wa"
-    href="https://wa.me/61400000000?text=Hello%20Kings%20%26%20Queens%2C%20I%20would%20like%20assistance%20with%20your%20fragrances."
-    target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24">
-      <path
-        d="M.057 24l1.687-6.163A11.9 11.9 0 0 1 .157 11.900C.16 5.340 5.495.010 12.050.010c3.180 0 6.170 1.240 8.410 3.490a11.800 11.800 0 0 1 3.480 8.410c0 6.560-5.340 11.890-11.890 11.890a11.900 11.900 0 0 1-5.690-1.450L.057 24zm6.600-3.810c1.680 1 3.280 1.590 5.390 1.590 5.450 0 9.890-4.430 9.890-9.880 0-5.460-4.420-9.890-9.880-9.890-5.450 0-9.890 4.430-9.890 9.880 0 2.230.65 3.890 1.750 5.630l-1 3.650 3.740-.98zm11.390-5.460c-.07-.12-.27-.2-.57-.35s-1.760-.87-2.030-.97-.47-.15-.67.15-.77.970-.94 1.170-.35.220-.64.070c-.3-.15-1.260-.46-2.390-1.470-.88-.79-1.480-1.760-1.650-2.060s-.02-.46.13-.61c.13-.13.3-.35.45-.52.150-.17.200-.3.300-.5s.05-.37-.02-.52c-.08-.15-.67-1.610-.92-2.210-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37s-1.040 1.020-1.040 2.480 1.070 2.880 1.210 3.070c.15.2 2.100 3.200 5.080 4.490.71.31 1.260.49 1.690.63.71.23 1.360.19 1.870.12.57-.09 1.760-.72 2.010-1.410.25-.7.25-1.290.17-1.410z" />
-    </svg></a>
   <div class="toast" id="toast"></div>
 
 
@@ -5573,18 +5559,15 @@
         <img id="qvImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Product">
       </div>
       <div class="qv-content">
-        <div class="qv-sub">Kings &amp; Queens · Eau de Parfum</div>
+        <div class="qv-sub" id="qvSub">Kings &amp; Queens · Pure Extract</div>
         <h2 class="qv-title" id="qvTitle"></h2>
         <div class="qv-rating">★ 5.0 / 5</div>
         <div class="qv-prices">
-          <span class="qv-price-now" id="qvPriceNow">A$59.95</span>
-          <span class="qv-price-old" id="qvPriceOld">A$74.95</span>
-          <span class="qv-price-off" id="qvPriceOff">20% off</span>
+          <span class="qv-price-now" id="qvPriceNow">A$120.00</span>
+          <span class="qv-price-old" id="qvPriceOld" style="display:none"></span>
+          <span class="qv-price-off" id="qvPriceOff" style="display:none"></span>
         </div>
-        <div>
-          <div class="qv-opt-label">Size</div>
-          <div class="qv-sizes" id="qvSizes"></div>
-        </div>
+        <div class="qv-opt-note" id="qvOptNote"></div>
         <div class="qv-actions-row">
           <div class="qv-qty">
             <button onclick="qvChangeQty(-1)" aria-label="Decrease quantity">−</button>
@@ -5608,7 +5591,7 @@
               <span>−</span>
             </button>
             <div class="qv-acc-body">
-              Handcrafted Extrait de Parfum 40%, made by hand in bespoke small batches by our founder.
+              Handcrafted Pure Extract, made by hand in bespoke small batches by our founder.
             </div>
           </div>
           <div class="qv-acc-item">
@@ -5640,12 +5623,12 @@
         onclick="openCart(false)">✕</button></div>
     <div class="kc-b">
       <div id="ki"></div>
-      <section class="al">
+      <section class="al" id="alSection">
         <div class="al-header">
           <h4>You May Also Like</h4>
           <div class="al-nav">
-            <button aria-label="Previous upsell" onclick="$('kr').scrollBy({left:-250,behavior:'smooth'})">‹</button>
-            <button aria-label="Next upsell" onclick="$('kr').scrollBy({left:250,behavior:'smooth'})">›</button>
+            <button id="alPrev" aria-label="Previous upsell" onclick="stepUpsell(-1)">‹</button>
+            <button id="alNext" aria-label="Next upsell" onclick="stepUpsell(1)">›</button>
           </div>
         </div>
         <div class="row" id="kr"></div>
@@ -5681,16 +5664,20 @@
   </div>
 
   <script>
-    const $ = id => document.getElementById(id), CUR = 'A$', FREE = 150, STAR = '<svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z"/></svg>';
-    const money = n => CUR + n.toFixed(2), pct = (a, b) => Math.round((b - a) / b * 100);
-    const P = 'asset/', S = [["50ml", 59.95, 74.95], ["100ml", 99.95, 129.95]];
+    const $ = id => document.getElementById(id), CUR = 'A$', STAR = '<svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z"/></svg>';
+    const money = n => CUR + n.toFixed(2);
+    const P = 'asset/';
     const prods = [
-      { id: 101, tab: 'him', name: 'King’s Gold', img: P + 'bottle-kings-gold.webp', hover: P + 'hover-kings-gold.webp', rating: 5, sizes: S },
-      { id: 102, tab: 'him', name: 'King’s Silver', img: P + 'bottle-kings-silver.webp', hover: P + 'hover-kings-silver.webp', rating: 5, sizes: S },
-      { id: 103, tab: 'him', name: 'King’s Bronze', img: P + 'bottle-kings-bronze.webp', hover: P + 'hover-kings-bronze.webp', rating: 4.5, sizes: S },
-      { id: 201, tab: 'her', name: 'Queen’s Sapphire', img: P + 'bottle-queens-sapphire.webp', hover: P + 'hover-queens-sapphire.webp', rating: 5, sizes: S },
-      { id: 202, tab: 'her', name: 'Queen’s Ruby', img: P + 'bottle-queens-ruby.webp', hover: P + 'hover-queens-ruby.webp', rating: 5, sizes: S },
-      { id: 203, tab: 'her', name: 'Queen’s Emerald', img: P + 'bottle-queens-emerald.webp', hover: P + 'hover-queens-emerald.webp', rating: 4.5, sizes: S }
+      { id: 101, tab: 'him', name: 'King’s Gold', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-kings-gold.webp', hover: P + 'updated images/hover-kings-gold.webp', rating: 5, desc: 'Warm, radiant and made to be noticed. Finished in brushed gold with a faceted cap, for the man who leads with quiet confidence.' },
+      { id: 102, tab: 'him', name: 'King’s Silver', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-kings-silver.webp', hover: P + 'updated images/hover-kings-silver.webp', rating: 5, desc: 'Cool, clear and composed. Polished silver glass beneath a faceted cap, for the man who values precision over show.' },
+      { id: 103, tab: 'him', name: 'King’s Bronze', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-kings-bronze.webp', hover: P + 'updated images/hover-kings-bronze.webp', rating: 4.5, desc: 'Deep, warm and grounded. Warm copper-bronze glass for the man with a steady, commanding presence.' },
+      { id: 104, tab: 'him', name: 'Kings Complete Set', price: 360, opt: 'Complete Set', label: 'Complete Set', img: P + 'updated images/Kings Fragrance Set.webp', hover: P + 'updated images/Kings Fragrance Set hover.webp', rating: 5, desc: 'All three 100ml bottles: King’s Gold, King’s Silver, King’s Bronze' },
+      { id: 105, tab: 'him', name: 'Kings Carry-On Spray 3-Pack', price: 75, opt: 'Carry-On 3-Pack', label: 'Carry-On 3-Pack', img: P + 'updated images/Kings Tester Set.webp', hover: '', rating: 5, desc: 'Three 5ml carry-on sprayers: King’s Gold, King’s Silver, King’s Bronze' },
+      { id: 201, tab: 'her', name: 'Queen’s Diamond', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-queens-diamond.webp', hover: P + 'updated images/hover-queens-diamond.webp', rating: 5, desc: 'Royal beauty, strength and grace. Deep sapphire-blue glass with a gold cap, for the woman who carries herself with calm authority.' },
+      { id: 202, tab: 'her', name: 'Queen’s Ruby', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-queens-ruby.webp', hover: P + 'updated images/hover-queens-ruby.webp', rating: 5, desc: 'Timeless luxe, mystique and poise. Cut in rich ruby-red glass with a polished silver cap, for the woman who is bold without being loud.' },
+      { id: 203, tab: 'her', name: 'Queen’s Emerald', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-queens-emerald.webp', hover: P + 'updated images/hover-queens-emerald.webp', rating: 4.5, desc: 'Timeless luxe, mystique and poise. Emerald-green glass beneath its gold cap, for the woman who is elegant, self-assured and mysterious.' },
+      { id: 204, tab: 'her', name: 'Queens Complete Set', price: 360, opt: 'Complete Set', label: 'Complete Set', img: P + 'updated images/Queens  Fragrance Set.webp', hover: P + 'updated images/queens Fragrance Set hover.webp', rating: 5, desc: 'All three 100ml bottles: Queen’s Diamond, Queen’s Ruby, Queen’s Emerald' },
+      { id: 205, tab: 'her', name: 'Queens Carry-On Spray 3-Pack', price: 75, opt: 'Carry-On 3-Pack', label: 'Carry-On 3-Pack', img: P + 'updated images/Queens Tester Set.webp', hover: '', rating: 5, desc: 'Three 5ml carry-on sprayers: Queen’s Diamond, Queen’s Ruby, Queen’s Emerald' }
     ];
     let curTab = 'him';
 
@@ -5801,21 +5788,21 @@
     }
     function render() {
       const r = $('rail');
-      r.innerHTML = prods.filter(p => p.tab === curTab).map(p => {
-        const s = p.sizes[0]; return `<article class="cd">
+      r.innerHTML = prods.filter(p => p.tab === curTab).map(p => `<article class="cd">
    <div class="cd-im" onclick="openQv(${p.id})">
      <img class="img-main" src="${p.img}" alt="${p.name}" loading="lazy">
      ${p.hover ? `<img class="img-hover" src="${p.hover}" alt="${p.name}" loading="lazy">` : ''}
    </div>
    <div class="cd-i"><div class="rt">${STAR}<span>${p.rating.toFixed(1)} / 5</span></div><h3 class="nm" onclick="openQv(${p.id})">${p.name}</h3>
-   <select class="sz" aria-label="Size" onchange="cardSize(this,${p.id})">${p.sizes.map((x, k) => `<option value="${k}">${x[0]}</option>`).join('')}</select>
-   <div class="pr"><b>${money(s[1])}</b></div>
-   <button class="btn" onclick="cardAdd(this,${p.id})">ADD TO CART <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-left:4px;"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></button></div></article>`
-      }).join('');
+   <span class="cd-lbl">${p.label}</span>
+   <div class="pr"><b>${money(p.price)}</b></div>
+   <button class="btn" onclick="cardAdd(${p.id})">ADD TO CART <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-left:4px;"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></button></div></article>`).join('');
       r.scrollLeft = 0; arrows();
     }
-    function cardSize(sel, id) { const p = prods.find(x => x.id === id), s = p.sizes[+sel.value], c = sel.closest('.cd'); if(c) { const bEl = c.querySelector('.pr b'); if(bEl) bEl.textContent = money(s[1]); const sEl = c.querySelector('.pr s'); if(sEl) sEl.textContent = money(s[2]); } }
-    function cardAdd(b, id) { const p = prods.find(x => x.id === id), s = p.sizes[+b.closest('.cd').querySelector('select').value]; addItem(p.name, s[1], s[2], p.img, s[0]) }
+    function cardAdd(id) {
+      const p = prods.find(x => x.id === id);
+      if (p) addItem(p.name, p.price, p.img, p.opt);
+    }
     function slide(d) {
       const r = $('rail');
       if (!r) return;
@@ -5849,10 +5836,10 @@
     /* cart */
     let cart = [];
     const upsell = [
-      { name: 'Queen’s Sapphire', img: P + 'bottle-queens-sapphire.webp', price: 59.95, compare: 74.95, opt: '50ml', sizes: [['50ml', 59.95, 74.95], ['100ml', 99.95, 129.95]] },
-      { name: 'Queen’s Ruby', img: P + 'bottle-queens-ruby.webp', price: 59.95, compare: 74.95, opt: '50ml', sizes: [['50ml', 59.95, 74.95], ['100ml', 99.95, 129.95]] },
-      { name: 'King’s Silver', img: P + 'bottle-kings-silver.webp', price: 59.95, compare: 74.95, opt: '50ml', sizes: [['50ml', 59.95, 74.95], ['100ml', 99.95, 129.95]] },
-      { name: 'King’s Bronze', img: P + 'bottle-kings-bronze.webp', price: 59.95, compare: 74.95, opt: '50ml', sizes: [['50ml', 59.95, 74.95], ['100ml', 99.95, 129.95]] }
+      { name: 'Kings Carry-On Spray 3-Pack', img: P + 'updated images/Kings Tester Set.webp', price: 75, opt: 'Carry-On 3-Pack' },
+      { name: 'Queens Carry-On Spray 3-Pack', img: P + 'updated images/Queens Tester Set.webp', price: 75, opt: 'Carry-On 3-Pack' },
+      { name: 'Queen’s Diamond', img: P + 'updated images/bottle-queens-diamond.webp', price: 120, opt: '100ml' },
+      { name: 'King’s Silver', img: P + 'updated images/bottle-kings-silver.webp', price: 120, opt: '100ml' }
     ];
     const bin = '<svg viewBox="0 0 24 24"><path d="M9 3h6l1 2h4v2H4V5h4l1-2zM6 9h12l-1 12H7L6 9z"/></svg>';
 
@@ -5927,14 +5914,33 @@
       if (icon) icon.textContent = isOpen ? '+' : '−';
     }
 
+    function stepUpsell(dir) {
+      const r = $('kr');
+      if (!r) return;
+      const step = r.clientWidth || r.offsetWidth || 300;
+      r.scrollBy({ left: dir * step, behavior: 'smooth' });
+    }
+    function updateUpsellArrows() {
+      const r = $('kr'), prev = $('alPrev'), next = $('alNext');
+      if (!r || !prev || !next) return;
+      const atStart = r.scrollLeft <= 2;
+      const atEnd = r.scrollWidth <= r.clientWidth + 2 || r.scrollLeft + r.clientWidth >= r.scrollWidth - 2;
+      prev.disabled = atStart;
+      next.disabled = atEnd;
+    }
+
     function renderCart() {
       const n = cart.reduce((a, i) => a + i.qty, 0), tot = cart.reduce((a, i) => a + i.price * i.qty, 0);
       $('kt').textContent = `Your Cart (${n} items)`; document.querySelectorAll('.cn').forEach(e => { e.textContent = n; e.style.display = n > 0 ? 'inline-flex' : 'none'; });
       $('ki').innerHTML = cart.map((i, k) => `<div class="ci"><img src="${i.img}" alt="${i.name}"><div><p>${i.name}</p>
-   <select class="sz" aria-label="Size" onchange="cartSize(${k},this.value)">${i.opts.map(o => `<option ${o === i.opt ? 'selected' : ''}>${o}</option>`).join('')}</select></div>
+   <div style="font-size:12px;color:var(--mut);margin-top:4px;">${i.opt}</div></div>
    <div class="ci-r"><div><b>${money(i.price)}</b></div>
    <div class="ci-c"><div class="qt"><button aria-label="Less" onclick="qty(${k},-1)">−</button><span>${i.qty}</span><button aria-label="More" onclick="qty(${k},1)">+</button></div><button class="del" aria-label="Remove" onclick="cart.splice(${k},1);renderCart()">${bin}</button></div></div></div>`).join('') || '<p style="text-align:center;padding:40px 0;color:#777">Your cart is empty.</p>';
-      $('kr').innerHTML = upsell.map((u, k) => `
+      const availUpsell = upsell.map((u, idx) => ({ u, idx })).filter(x => !cart.some(i => i.name === x.u.name));
+      if ($('alSection')) $('alSection').style.display = availUpsell.length ? '' : 'none';
+      const kr = $('kr');
+      if (kr) {
+        kr.innerHTML = availUpsell.map(({ u, idx }) => `
   <div class="uc">
     <div class="uc-top">
       <div class="uc-img-box">
@@ -5942,15 +5948,17 @@
       </div>
       <div class="uc-meta">
         <p class="uc-title">${u.name}</p>
+        <div class="uc-opt">${u.opt === '100ml' ? '100ml Bottle' : u.opt}</div>
         <div class="uc-price"><b>${money(u.price)}</b></div>
       </div>
     </div>
-    <select class="sz uc-sz" aria-label="Select size" onchange="upsell[${k}].opt=this.value;upsell[${k}].price=upsell[${k}].sizes.find(s=>s[0]===this.value)[1];renderCart()">
-      ${u.sizes.map(s => `<option value="${s[0]}" ${s[0] === u.opt ? 'selected' : ''}>${s[0]} · ${money(s[1])}</option>`).join('')}
-    </select>
-    <button class="uc-add-btn" onclick="addUp(${k})">+ ADD</button>
+    <button class="uc-add-btn" onclick="addUp(${idx})">+ ADD</button>
   </div>
 `).join('');
+        kr.scrollLeft = 0;
+        kr.onscroll = updateUpsellArrows;
+        updateUpsellArrows();
+      }
       if ($('ksv')) { $('ksv').textContent = ''; $('ksv').style.display = 'none'; }
       if ($('ko')) { $('ko').textContent = ''; $('ko').style.display = 'none'; }
       $('kn').textContent = money(tot);
@@ -5958,9 +5966,9 @@
       
       $('kb').innerHTML = `<div><span>Subtotal</span><span>${money(tot)}</span></div><div><span>Shipping</span><span>Calculated at checkout</span></div>`;
     }
+    addEventListener('resize', updateUpsellArrows);
     function qty(k, d) { cart[k].qty += d; if (cart[k].qty < 1) cart.splice(k, 1); renderCart() }
-    function cartSize(k, o) { const i = cart[k]; i.opt = o; if (o === '100ml') { i.price = 99.95; i.compare = 129.95 } else if (o === '50ml') { i.price = 59.95; i.compare = 74.95 } renderCart() }
-    function addItem(name, price, compare, img, opt = '100ml') {
+    function addItem(name, price, img, opt = '100ml') {
       const m = cart.find(i => i.name === name && i.opt === opt);
       let newItemId;
       if (m) {
@@ -5968,7 +5976,7 @@
         newItemId = m.id;
       } else {
         newItemId = Date.now() + Math.random();
-        cart.unshift({ id: newItemId, name, img, opts: (opt === '50ml' || opt === '100ml') ? ['50ml', '100ml'] : [opt], opt, price, compare, qty: 1 });
+        cart.unshift({ id: newItemId, name, img, opt, price, qty: 1 });
       }
       renderCart();
       openCart(true);
@@ -5989,18 +5997,7 @@
       }, 50);
     }
 
-    function upsellSize(k, optVal) {
-      const u = upsell[k];
-      const sizeObj = u.sizes.find(s => s[0] === optVal);
-      if (sizeObj) {
-        u.opt = sizeObj[0];
-        u.price = sizeObj[1];
-        u.compare = sizeObj[2];
-        renderCart();
-      }
-    }
-
-    function addUp(k) { const u = upsell[k]; addItem(u.name, u.price, u.compare, u.img, u.opt || '50ml') }
+    function addUp(k) { const u = upsell[k]; addItem(u.name, u.price, u.img, u.opt) }
     
     // Esc key close handler for Quick View & Cart Drawer
     document.addEventListener('keydown', e => {
@@ -6015,6 +6012,7 @@
       if (kc) kc.classList.toggle('on', v);
       if (kv) kv.classList.toggle('on', v);
       document.body.style.overflow = v ? 'hidden' : '';
+      if (v) setTimeout(updateUpsellArrows, 60);
     }
     function checkout() { cart.length ? toast('Online checkout will be connected before launch.') : toast('Your cart is empty.') }
 
@@ -6028,27 +6026,26 @@
 
     /* Quick View Logic */
     let qvCurProduct = null;
-    let qvCurSize = '50ml';
     let qvCurQty = 1;
 
     function openQv(id) {
       const p = prods.find(x => x.id === id);
       if (!p) return;
       qvCurProduct = p;
-      qvCurSize = '50ml';
       qvCurQty = 1;
 
+      if ($('qvSub')) $('qvSub').textContent = 'Kings & Queens · ' + p.label;
       $('qvTitle').textContent = p.name;
       $('qvImg').src = p.img;
       $('qvImg').alt = p.name;
       $('qvQtyVal').textContent = qvCurQty;
+      $('qvPriceNow').textContent = money(p.price);
+      $('qvPriceOld').style.display = 'none';
+      $('qvPriceOld').textContent = '';
+      $('qvPriceOff').style.display = 'none';
+      $('qvPriceOff').textContent = '';
+      if ($('qvOptNote')) $('qvOptNote').textContent = p.desc || '';
 
-      const szContainer = $('qvSizes');
-      szContainer.innerHTML = p.sizes.map(s => `
-        <button class="qv-size-btn ${s[0] === qvCurSize ? 'active' : ''}" onclick="qvSelectSize('${s[0]}')">${s[0]}</button>
-      `).join('');
-
-      qvUpdatePricing();
       $('qvOverlay').classList.add('active');
       document.body.style.overflow = 'hidden';
     }
@@ -6059,22 +6056,6 @@
       document.body.style.overflow = '';
     }
 
-    function qvSelectSize(s) {
-      qvCurSize = s;
-      document.querySelectorAll('.qv-size-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.textContent.trim() === s);
-      });
-      qvUpdatePricing();
-    }
-
-    function qvUpdatePricing() {
-      if (!qvCurProduct) return;
-      const s = qvCurProduct.sizes.find(x => x[0] === qvCurSize) || qvCurProduct.sizes[0];
-      $('qvPriceNow').textContent = money(s[1]);
-      $('qvPriceOld').textContent = money(s[2]);
-      $('qvPriceOff').textContent = pct(s[1], s[2]) + '% off';
-    }
-
     function qvChangeQty(d) {
       qvCurQty = Math.max(1, qvCurQty + d);
       $('qvQtyVal').textContent = qvCurQty;
@@ -6082,10 +6063,10 @@
 
     function qvAddToCart() {
       if (!qvCurProduct) return;
-      const s = qvCurProduct.sizes.find(x => x[0] === qvCurSize) || qvCurProduct.sizes[0];
+      const p = qvCurProduct;
       closeQv();
       for (let i = 0; i < qvCurQty; i++) {
-        addItem(qvCurProduct.name, s[1], s[2], qvCurProduct.img, s[0]);
+        addItem(p.name, p.price, p.img, p.opt);
       }
     }
 
@@ -6093,15 +6074,6 @@
 
 
   </script>
-
-  <!-- WhatsApp Floating Contact -->
-  <a href="https://wa.me/61400000000" class="wa-float" target="_blank" rel="noopener noreferrer"
-    aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 24 24">
-      <path
-        d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.42 0-2.82-.37-4.06-1.07l-.29-.17-3.02.79.81-2.94-.19-.31a8.19 8.19 0 0 1-1.26-4.37c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.4-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43l-.48-.01c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.78 2.72 4.31 3.81.6.26 1.07.42 1.44.53.61.19 1.16.17 1.6.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29z" />
-    </svg>
-  </a>
 
 
   <!-- Back to Top Floating Button -->
