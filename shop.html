@@ -100,37 +100,43 @@
         <aside class="shop-sidebar" id="shopSidebar" aria-label="Filter fragrances">
           <div class="shop-filter-head">
             <h2>Filters</h2>
-            <div style="display:flex;gap:8px;align-items:center;">
+            <div style="display:flex;gap:12px;align-items:center;">
               <button type="button" class="shop-clear-btn" id="shopClearBtn">Clear all</button>
-              <button type="button" class="shop-mob-filter-btn" id="shopFilterClose" style="padding:6px 10px;min-height:34px;">Done</button>
+              <button type="button" class="shop-drawer-close" id="shopFilterClose" aria-label="Close filters">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+              </button>
             </div>
           </div>
 
-          <div class="filter-group">
-            <h3>Categories</h3>
-            <label class="filter-opt"><input type="radio" name="fCol" value="all" checked><span>All Fragrances</span><span class="filter-opt-count">10</span></label>
-            <label class="filter-opt"><input type="radio" name="fCol" value="him"><span>Kings (For Him)</span><span class="filter-opt-count">5</span></label>
-            <label class="filter-opt"><input type="radio" name="fCol" value="her"><span>Queens (For Her)</span><span class="filter-opt-count">5</span></label>
-          </div>
+          <div class="shop-filter-body">
+            <div class="filter-group">
+              <h3>Categories</h3>
+              <label class="filter-opt"><input type="radio" name="fCol" value="all" checked><span>All Fragrances</span><span class="filter-opt-count">10</span></label>
+              <label class="filter-opt"><input type="radio" name="fCol" value="him"><span>Kings (For Him)</span><span class="filter-opt-count">5</span></label>
+              <label class="filter-opt"><input type="radio" name="fCol" value="her"><span>Queens (For Her)</span><span class="filter-opt-count">5</span></label>
+            </div>
 
-          <div class="filter-group">
-            <h3>Format</h3>
-            <label class="filter-opt"><input type="checkbox" name="fType" value="bottle"><span>100ml Bottle</span><span class="filter-opt-count">6</span></label>
-            <label class="filter-opt"><input type="checkbox" name="fType" value="set"><span>Complete Set</span><span class="filter-opt-count">2</span></label>
-            <label class="filter-opt"><input type="checkbox" name="fType" value="pack"><span>Carry-On 3-Pack</span><span class="filter-opt-count">2</span></label>
-          </div>
+            <div class="filter-group">
+              <h3>Format</h3>
+              <label class="filter-opt"><input type="checkbox" name="fType" value="bottle"><span>100ml Bottle</span><span class="filter-opt-count">6</span></label>
+              <label class="filter-opt"><input type="checkbox" name="fType" value="set"><span>Complete Set</span><span class="filter-opt-count">2</span></label>
+              <label class="filter-opt"><input type="checkbox" name="fType" value="pack"><span>Carry-On 3-Pack</span><span class="filter-opt-count">2</span></label>
+            </div>
 
-          <div class="filter-group">
-            <h3>Price Range</h3>
-            <div class="price-bar-wrap">
-              <div class="price-range-head">
-                <label for="priceRangeSlider">Max Price</label>
-                <strong id="priceRangeVal">A$75 – A$360</strong>
+            <div class="filter-group">
+              <h3>Price Range</h3>
+              <div class="price-bar-wrap">
+                <div class="price-range-head">
+                  <label for="priceRangeSlider">Max Price</label>
+                  <strong id="priceRangeVal">A$75 – A$360</strong>
+                </div>
+                <input type="range" id="priceRangeSlider" class="price-range-slider" min="75" max="360" step="5" value="360" aria-label="Maximum price in Australian dollars">
               </div>
-              <input type="range" id="priceRangeSlider" class="price-range-slider" min="75" max="360" step="5" value="360" aria-label="Maximum price in Australian dollars">
             </div>
           </div>
-          <button type="button" class="btn shop-drawer-apply" id="shopDrawerApplyBtn">View Results (10)</button>
+          <div class="shop-drawer-foot">
+            <button type="button" class="btn shop-drawer-apply" id="shopDrawerApplyBtn">View Results (10)</button>
+          </div>
         </aside>
 
         <div>
