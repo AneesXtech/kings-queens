@@ -188,24 +188,50 @@
       }
 
       const subtotal = items.reduce((s, i) => s + Number(i.price) * Number(i.qty), 0);
+      const totalItems = items.reduce((a, b) => a + Number(b.qty), 0);
+      const initialShip = subtotal >= 150 ? 0 : 12;
+      const initialShipText = initialShip === 0 ? 'Free (Orders A$150+)' : money(initialShip);
+      const initialGrand = subtotal + initialShip;
+
       const summaryItemsHtml = items.map(i => `
         <div style="display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(210,169,80,.14);">
-          <img src="${escapeHtml(i.img)}" alt="${escapeHtml(i.name)}" width="54" height="64" style="width:54px;height:64px;object-fit:cover;border-radius:3px;border:1px solid var(--ln);">
+          <img src="${escapeHtml(i.img)}" alt="${escapeHtml(i.name)}" width="54" height="64" style="width:54px;height:64px;object-fit:cover;border-radius:3px;border:1px solid var(--ln);flex-shrink:0;">
           <div style="flex:1;min-width:0;">
             <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;">${escapeHtml(i.name)}</div>
             <div style="font-size:12px;color:var(--mut);">${escapeHtml(i.opt === '100ml' ? '100ml Bottle' : i.opt)} × ${i.qty}</div>
           </div>
-          <strong style="color:var(--gd2);">${money(i.price * i.qty)}</strong>
+          <strong style="color:var(--gd2);flex-shrink:0;">${money(i.price * i.qty)}</strong>
         </div>
       `).join('');
 
+      function buildSummaryBreakdown(prefix) {
+        return `
+          <div style="margin-bottom:14px;">${summaryItemsHtml}</div>
+          ${meta.giftWrap ? `<div class="kq-summary-row"><span>Gift Presentation Note</span><span>Included</span></div>` : ''}
+          ${meta.note ? `<div class="kq-summary-row"><span>Order Note</span><span style="max-width:60%;text-align:right;">${escapeHtml(meta.note)}</span></div>` : ''}
+          <div class="kq-field" style="margin:14px 0;">
+            <label for="${prefix}Discount">Discount / Gift Code</label>
+            <div class="checkout-discount-row">
+              <input class="kq-input" id="${prefix}Discount" type="text" disabled placeholder="No active discount codes" style="flex:1;min-width:0;">
+              <button type="button" class="btn-outline" disabled>Apply</button>
+            </div>
+          </div>
+          <div class="kq-summary-row"><span>Subtotal (AUD)</span><span>${money(subtotal)}</span></div>
+          <div class="kq-summary-row"><span>Shipping</span><span id="${prefix}ShipCostText">${initialShipText}</span></div>
+          <div class="kq-summary-total"><span>Total (AUD)</span><b id="${prefix}GrandTotal">${money(initialGrand)}</b></div>
+        `;
+      }
+
       host.innerHTML = `
         <details class="checkout-mob-summary kq-card-panel">
-          <summary style="cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:'Manrope',sans-serif;font-size:14px;font-weight:700;">
-            <span>Show Order Summary (${items.reduce((a, b) => a + b.qty, 0)} items)</span>
-            <strong style="color:var(--gd2);">${money(subtotal)}</strong>
+          <summary class="checkout-mob-toggle">
+            <span class="checkout-mob-label">
+              <span>Order Summary (${totalItems} ${totalItems === 1 ? 'item' : 'items'})</span>
+              <svg class="checkout-mob-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+            <strong style="color:var(--gd2);font-size:15px;" id="chkMobTotal">${money(initialGrand)}</strong>
           </summary>
-          <div style="margin-top:14px;">${summaryItemsHtml}</div>
+          <div style="margin-top:14px;padding-top:10px;border-top:1px solid rgba(210,169,80,.14);">${buildSummaryBreakdown('chkMob')}</div>
         </details>
 
         <div class="checkout-grid" data-checkout-funnel="shopify-ready">
@@ -218,7 +244,7 @@
                 <span class="kq-error" id="errChkEmail"></span>
               </div>
               <div class="kq-field full">
-                <label class="filter-opt"><input type="checkbox" id="chkOptIn"> Keep me informed on new releases and private invitations</label>
+                <label class="filter-opt checkout-opt-row"><input type="checkbox" id="chkOptIn"><span>Keep me informed on new releases and private invitations</span></label>
               </div>
             </div>
 
@@ -246,7 +272,7 @@
               </div>
               <div class="kq-field">
                 <label for="chkState">State / Territory *</label>
-                <select class="kq-input" id="chkState" required autocomplete="address-level1">
+                <select class="kq-input kq-select" id="chkState" required autocomplete="address-level1">
                   <option value="">Select state…</option>
                   <option value="NSW">New South Wales (NSW)</option>
                   <option value="VIC">Victoria (VIC)</option>
@@ -271,48 +297,37 @@
             </div>
 
             <h2 class="kq-h2">Shipping Method</h2>
-            <div style="display:grid;gap:10px;margin-bottom:24px;" role="radiogroup" aria-label="Shipping method">
-              <label class="pdp-gift-check" style="justify-content:space-between;">
-                <span><input type="radio" name="shipMethod" value="standard" checked style="margin-right:8px;"> Standard Australia Post (3–5 business days)</span>
-                <strong>${subtotal >= 150 ? 'Free' : 'A$12.00'}</strong>
+            <div class="checkout-ship-list" role="radiogroup" aria-label="Shipping method">
+              <label class="checkout-ship-card">
+                <span class="checkout-ship-left">
+                  <input type="radio" name="shipMethod" value="standard" checked>
+                  <span>Standard Australia Post<br><span style="font-size:12px;color:var(--mut);">3–5 business days</span></span>
+                </span>
+                <span class="checkout-ship-price">${subtotal >= 150 ? 'Free' : 'A$12.00'}</span>
               </label>
-              <label class="pdp-gift-check" style="justify-content:space-between;">
-                <span><input type="radio" name="shipMethod" value="express" style="margin-right:8px;"> Express Australia Post (1–2 business days)</span>
-                <strong>A$20.00</strong>
+              <label class="checkout-ship-card">
+                <span class="checkout-ship-left">
+                  <input type="radio" name="shipMethod" value="express">
+                  <span>Express Australia Post<br><span style="font-size:12px;color:var(--mut);">1–2 business days</span></span>
+                </span>
+                <span class="checkout-ship-price">A$20.00</span>
               </label>
             </div>
 
             <h2 class="kq-h2">Payment</h2>
-            <div class="checkout-placeholder-box" data-payment-gateway="pending" aria-disabled="true" style="margin-bottom:20px;">
+            <div class="checkout-placeholder-box" data-payment-gateway="pending" aria-disabled="true" style="margin-bottom:22px;">
               <strong style="display:block;color:var(--gd2);margin-bottom:6px;">Payment gateway to be connected</strong>
               <p>Online card and wallet payments (Visa, Mastercard, Amex, Apple Pay, Google Pay) are handled directly through our secure gateway upon launch. No card numbers are stored in this preview.</p>
-              <div style="margin-top:12px;">
-                <label class="sr-only" for="disabledCardInput">Card number placeholder</label>
-                <input id="disabledCardInput" class="kq-input" type="text" disabled value="Payment gateway disabled in preview" aria-label="Payment gateway disabled in preview" style="width:100%;">
-              </div>
+              <div class="checkout-pay-pill">Gateway connection pending (preview mode)</div>
             </div>
 
-            <button type="submit" class="btn" style="width:100%;">Review &amp; Preview Order Confirmation</button>
+            <button type="submit" class="btn" id="chkSubmitBtn" style="width:100%;">Review Order · ${money(initialGrand)}</button>
+            <p style="font-size:12px;color:var(--mut);margin-top:12px;text-align:center;line-height:1.5;">By placing an order once live, you agree to our <a href="terms-of-service.html" style="text-decoration:underline;color:var(--gd2);">Terms of Service</a> and <a href="refund-policy.html" style="text-decoration:underline;color:var(--gd2);">Refund Policy</a>.</p>
           </form>
 
-          <aside class="kq-card-panel" aria-label="Order summary">
+          <aside class="kq-card-panel checkout-aside" aria-label="Order summary">
             <h2 class="kq-h2">Order Summary</h2>
-            <div style="margin-bottom:16px;">${summaryItemsHtml}</div>
-
-            ${meta.giftWrap ? `<div class="kq-summary-row"><span>Gift Presentation Note</span><span>Included</span></div>` : ''}
-            ${meta.note ? `<div class="kq-summary-row"><span>Order Note</span><span style="max-width:60%;text-align:right;">${escapeHtml(meta.note)}</span></div>` : ''}
-
-            <div class="kq-field" style="margin:16px 0;">
-              <label for="chkDiscount">Discount / Gift Code</label>
-              <div style="display:flex;gap:8px;">
-                <input class="kq-input" id="chkDiscount" type="text" disabled placeholder="No active discount codes" style="flex:1;">
-                <button type="button" class="btn-outline" disabled>Apply</button>
-              </div>
-            </div>
-
-            <div class="kq-summary-row"><span>Subtotal (AUD)</span><span>${money(subtotal)}</span></div>
-            <div class="kq-summary-row"><span>Shipping</span><span id="chkShipCostText">${subtotal >= 150 ? 'Free (Orders A$150+)' : 'A$12.00'}</span></div>
-            <div class="kq-summary-total"><span>Total (AUD)</span><b id="chkGrandTotal">${money(subtotal + (subtotal >= 150 ? 0 : 12))}</b></div>
+            ${buildSummaryBreakdown('chk')}
             <p style="font-size:12px;color:var(--mut);margin-top:8px;">By placing an order once live, you agree to our <a href="terms-of-service.html" style="text-decoration:underline;color:var(--gd2);">Terms of Service</a> and <a href="refund-policy.html" style="text-decoration:underline;color:var(--gd2);">Refund Policy</a>.</p>
           </aside>
         </div>
@@ -322,8 +337,13 @@
         r.addEventListener('change', () => {
           const shipFee = r.value === 'express' ? 20 : (subtotal >= 150 ? 0 : 12);
           const text = shipFee === 0 ? 'Free (Orders A$150+)' : money(shipFee);
-          $('chkShipCostText').textContent = text;
-          $('chkGrandTotal').textContent = money(subtotal + shipFee);
+          const grand = money(subtotal + shipFee);
+          if ($('chkShipCostText')) $('chkShipCostText').textContent = text;
+          if ($('chkGrandTotal')) $('chkGrandTotal').textContent = grand;
+          if ($('chkMobShipCostText')) $('chkMobShipCostText').textContent = text;
+          if ($('chkMobGrandTotal')) $('chkMobGrandTotal').textContent = grand;
+          if ($('chkMobTotal')) $('chkMobTotal').textContent = grand;
+          if ($('chkSubmitBtn')) $('chkSubmitBtn').textContent = `Review Order · ${grand}`;
         });
       });
 

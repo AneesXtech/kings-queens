@@ -132,7 +132,7 @@
       <div class="pdp-sticky-prod">
         <img id="stickyImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt=""
           width="48" height="52">
-        <div style="min-width:0;">
+        <div class="pdp-sticky-text">
           <div id="stickyTitle" class="pdp-sticky-title"></div>
           <div id="stickyPrice" class="pdp-sticky-meta"></div>
         </div>
@@ -509,7 +509,9 @@
         $('pdpQtyVal').textContent = pdpQty;
         $('pdpAddBtn').textContent = `ADD TO CART — ${money(prod.price * pdpQty)}`;
         if ($('stickyQtyVal')) $('stickyQtyVal').textContent = pdpQty;
-        if ($('stickyAtcBtn')) $('stickyAtcBtn').textContent = `ADD TO CART — ${money(prod.price * pdpQty)}`;
+        if ($('stickyAtcBtn')) {
+          $('stickyAtcBtn').textContent = window.innerWidth <= 900 ? 'ADD TO CART' : `ADD TO CART — ${money(prod.price * pdpQty)}`;
+        }
       }
 
       function syncLightbox() {
