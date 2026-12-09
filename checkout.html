@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Checkout | Kings &amp; Queens Fine Fragrances</title>
+  <meta name="description" content="Complete your Australian delivery details for Kings &amp; Queens Fine Fragrances.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://kingsandqueensfragrances.com.au/checkout.html">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="asset/icon-180x180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#090705">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="cards.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <div class="ann"><a href="shop.html">ROYAL LUXURY PURE EXTRACT ELEMENTS · DISCOVER KINGS &amp; QUEENS</a></div>
+
+  <div class="hw">
+    <header class="hd" id="hd">
+      <div class="hd-in">
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens" width="144" height="60"></a>
+        <ul class="nav">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="shop.html">SHOP</a></li>
+          <li><a href="shop.html?c=her">WOMEN</a></li>
+          <li><a href="shop.html?c=him">MEN</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+        <div class="ics">
+          <button type="button" class="ib" aria-label="Search" onclick="$('sd').classList.toggle('on');$('sq').focus()"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button>
+          <button type="button" class="ib" aria-label="Account" onclick="toast('Log in to your Royal Account')"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+          <button type="button" class="ib" aria-label="Cart" onclick="openCart(true)"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="cb cn" style="display:none">0</span></button>
+        </div>
+        <div class="sd" id="sd">
+          <form class="sf" onsubmit="event.preventDefault();search($('sq').value)"><label class="sr-only" for="sq">Search fragrances</label><input id="sq" type="search" placeholder="Search King’s Gold, Diamond, Ruby…"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button></form>
+        </div>
+      </div>
+      <div class="mh">
+        <button type="button" class="bg" aria-label="Menu" onclick="drawer(true)"><i></i><i></i><i></i></button>
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens" width="130" height="54"></a>
+        <div class="ics">
+          <button type="button" class="ib" aria-label="Search" onclick="drawer(true);setTimeout(()=>$('mq').focus(),300)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button>
+          <button type="button" class="ib" aria-label="Cart" onclick="openCart(true)"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="cb cn" style="display:none">0</span></button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <div class="ov" id="ov" onclick="drawer(false)"></div>
+  <nav class="dr" id="dr" aria-label="Mobile menu">
+    <div class="dr-h"><img src="asset/logo.png" alt="Kings &amp; Queens" width="96" height="40"><button type="button" class="dr-x" aria-label="Close menu" onclick="drawer(false)">✕</button></div>
+    <form class="sf" onsubmit="event.preventDefault();drawer(false);search($('mq').value)"><label class="sr-only" for="mq">Search the collection</label><input id="mq" type="search" placeholder="Search the collection…"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button></form>
+    <a class="l" href="index.html">HOME</a>
+    <a class="l" href="shop.html">SHOP</a>
+    <a class="l" href="shop.html?c=her">WOMEN</a>
+    <a class="l" href="shop.html?c=him">MEN</a>
+    <a class="l" href="about.html">ABOUT</a>
+    <a class="l" href="contact.html">CONTACT US</a>
+    <div class="dr-f">Royal Luxury · Pure Extract Elements</div>
+  </nav>
+
+  <main id="mainContent">
+    <section class="kq-inner-hero">
+      <img src="asset/story-hall.webp" alt="Kings &amp; Queens Checkout" width="1200" height="320">
+      <div class="kq-inner-hero-in">
+        <nav class="kq-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><a href="cart.html">Cart</a><span aria-hidden="true">/</span><span>Checkout</span>
+        </nav>
+        <span class="kq-eyebrow">Secure Order Review</span>
+        <h1 class="kq-h1">Checkout</h1>
+        <p class="kq-lead">Australian delivery details and order summary.</p>
+      </div>
+    </section>
+    <div class="kq-wrap kq-section">
+
+      <div id="checkoutHost"></div>
+    </div>
+  </main>
+
+  <footer class="ft2" id="contact">
+    <div class="fg">
+      <div class="ft-brand">
+        <img src="asset/logo.png" alt="Kings &amp; Queens" width="160" height="80" style="height:80px;width:auto;margin-bottom:18px">
+        <b>Email:</b>
+        <p class="v"><a href="mailto:info@kingsandqueensfragrances.com.au">info@kingsandqueensfragrances.com.au</a></p>
+        <b>Phone:</b>
+        <p class="v"><a href="tel:+61000000000">+61 000 000 000</a></p>
+        <div class="so">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.9 4 12 4 12 4s-6.9 0-8.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 11.8a29 29 0 0 0 .4 5.3 2.8 2.8 0 0 0 2 2c1.7.4 8.6.4 8.6.4s6.9 0 8.6-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-5.3 29 29 0 0 0-.5-5.4zM9.75 15V8.5l5.75 3.25z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <button type="button" class="ft-acc-btn" onclick="toggleFtAcc(this)"><span>Quick Links</span><span class="ft-acc-icon">+</span></button>
+        <div class="ft-acc-content">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="shop.html?c=him">For Him</a></li>
+            <li><a href="shop.html?c=her">For Her</a></li>
+            <li><a href="sets.html">Gift Sets</a></li>
+            <li><a href="track-order.html">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3>Policy Pages</h3>
+        <button type="button" class="ft-acc-btn" onclick="toggleFtAcc(this)"><span>Policy Pages</span><span class="ft-acc-icon">+</span></button>
+        <div class="ft-acc-content">
+          <ul>
+            <li><a href="shipping-policy.html">Shipping &amp; Delivery</a></li>
+            <li><a href="refund-policy.html">Returns &amp; Refunds</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ft-nl">
+        <h3>Sign Up for Exclusive Privileges</h3>
+        <p class="v" style="margin:0">Receive private invitations, VIP privileges and early access to limited editions.</p>
+        <form class="nl" onsubmit="event.preventDefault();toast('Thank you for joining Kings &amp; Queens.');this.reset()">
+          <label class="sr-only" for="nlEmail">Email address</label>
+          <input id="nlEmail" type="email" placeholder="Email" required><button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="bb">
+      <span>© 2026 Kings &amp; Queens Fine Fragrances. All rights reserved.</span>
+      <span><img src="asset/footer payment icon.png" alt="Payment methods" width="200" height="26" style="height:26px;width:auto;vertical-align:middle;object-fit:contain;border-radius:3px;"></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="kv" id="kv" onclick="openCart(false)"></div>
+  <aside class="kc" id="kc" aria-label="Cart drawer">
+    <div class="kc-h"><span id="kt">Your Cart (0 items)</span><button type="button" class="kc-x" aria-label="Close cart" onclick="openCart(false)">✕</button></div>
+    <div class="kc-ship">
+      <div id="kcShipMsg">Free shipping across Australia on orders A$150+</div>
+      <div class="kc-ship-bar"><div class="kc-ship-fill" id="kcShipFill"></div></div>
+    </div>
+    <div class="kc-b">
+      <div id="ki" aria-live="polite"></div>
+    </div>
+    <footer class="kc-f">
+      <div class="tot" onclick="$('kb').classList.toggle('on')"><span>Estimated Total</span><div class="r"><b id="kn">A$0.00</b></div></div>
+      <div class="bk2" id="kb"></div>
+      <div class="kc-actions">
+        <a href="cart.html" class="btn-outline" style="width:100%;">Edit Cart</a>
+      </div>
+    </footer>
+  </aside>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="site-config.js"></script>
+  <script src="products.js"></script>
+  <script src="pages.js"></script>
+  <script>
+    (function () {
+      const host = $('checkoutHost');
+      const items = KQ_CART.readCart();
+      const meta = KQ_CART.readCartMeta();
+
+      if (!items.length) {
+        host.innerHTML = `
+          <div class="kq-empty-state">
+            <h2>Your Cart is Empty</h2>
+            <p>Add a fragrance, Complete Set, or Carry-On 3-Pack before proceeding to checkout.</p>
+            <a class="btn" href="shop.html">Browse Collection</a>
+          </div>`;
+        return;
+      }
+
+      const subtotal = items.reduce((s, i) => s + Number(i.price) * Number(i.qty), 0);
+      const summaryItemsHtml = items.map(i => `
+        <div style="display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(210,169,80,.14);">
+          <img src="${escapeHtml(i.img)}" alt="${escapeHtml(i.name)}" width="54" height="64" style="width:54px;height:64px;object-fit:cover;border-radius:3px;border:1px solid var(--ln);">
+          <div style="flex:1;min-width:0;">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;">${escapeHtml(i.name)}</div>
+            <div style="font-size:12px;color:var(--mut);">${escapeHtml(i.opt === '100ml' ? '100ml Bottle' : i.opt)} × ${i.qty}</div>
+          </div>
+          <strong style="color:var(--gd2);">${money(i.price * i.qty)}</strong>
+        </div>
+      `).join('');
+
+      host.innerHTML = `
+        <details class="checkout-mob-summary kq-card-panel">
+          <summary style="cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:'Manrope',sans-serif;font-size:14px;font-weight:700;">
+            <span>Show Order Summary (${items.reduce((a, b) => a + b.qty, 0)} items)</span>
+            <strong style="color:var(--gd2);">${money(subtotal)}</strong>
+          </summary>
+          <div style="margin-top:14px;">${summaryItemsHtml}</div>
+        </details>
+
+        <div class="checkout-grid" data-checkout-funnel="shopify-ready">
+          <form class="kq-card-panel" id="checkoutForm" novalidate>
+            <h2 class="kq-h2">Contact Information</h2>
+            <div class="kq-form-grid" style="margin-bottom:24px;">
+              <div class="kq-field full">
+                <label for="chkEmail">Email Address *</label>
+                <input class="kq-input" id="chkEmail" type="email" required autocomplete="email" placeholder="you@example.com.au">
+                <span class="kq-error" id="errChkEmail"></span>
+              </div>
+              <div class="kq-field full">
+                <label class="filter-opt"><input type="checkbox" id="chkOptIn"> Keep me informed on new releases and private invitations</label>
+              </div>
+            </div>
+
+            <h2 class="kq-h2">Shipping Address (Australia)</h2>
+            <div class="kq-form-grid" style="margin-bottom:24px;">
+              <div class="kq-field">
+                <label for="chkFirst">First Name *</label>
+                <input class="kq-input" id="chkFirst" type="text" required autocomplete="given-name">
+                <span class="kq-error" id="errChkFirst"></span>
+              </div>
+              <div class="kq-field">
+                <label for="chkLast">Last Name *</label>
+                <input class="kq-input" id="chkLast" type="text" required autocomplete="family-name">
+                <span class="kq-error" id="errChkLast"></span>
+              </div>
+              <div class="kq-field full">
+                <label for="chkAddr">Street Address *</label>
+                <input class="kq-input" id="chkAddr" type="text" required autocomplete="street-address" placeholder="Street number and name">
+                <span class="kq-error" id="errChkAddr"></span>
+              </div>
+              <div class="kq-field">
+                <label for="chkCity">Suburb / City *</label>
+                <input class="kq-input" id="chkCity" type="text" required autocomplete="address-level2">
+                <span class="kq-error" id="errChkCity"></span>
+              </div>
+              <div class="kq-field">
+                <label for="chkState">State / Territory *</label>
+                <select class="kq-input" id="chkState" required autocomplete="address-level1">
+                  <option value="">Select state…</option>
+                  <option value="NSW">New South Wales (NSW)</option>
+                  <option value="VIC">Victoria (VIC)</option>
+                  <option value="QLD">Queensland (QLD)</option>
+                  <option value="WA">WA</option>
+                  <option value="SA">South Australia (SA)</option>
+                  <option value="TAS">Tasmania (TAS)</option>
+                  <option value="ACT">Australian Capital Territory (ACT)</option>
+                  <option value="NT">Northern Territory (NT)</option>
+                </select>
+                <span class="kq-error" id="errChkState"></span>
+              </div>
+              <div class="kq-field">
+                <label for="chkPost">Australian Postcode (4 digits) *</label>
+                <input class="kq-input" id="chkPost" type="text" inputmode="numeric" maxlength="4" required autocomplete="postal-code" placeholder="e.g. 2000">
+                <span class="kq-error" id="errChkPost"></span>
+              </div>
+              <div class="kq-field">
+                <label for="chkPhone">Phone Number (optional)</label>
+                <input class="kq-input" id="chkPhone" type="tel" autocomplete="tel" placeholder="+61 400 000 000">
+              </div>
+            </div>
+
+            <h2 class="kq-h2">Shipping Method</h2>
+            <div style="display:grid;gap:10px;margin-bottom:24px;" role="radiogroup" aria-label="Shipping method">
+              <label class="pdp-gift-check" style="justify-content:space-between;">
+                <span><input type="radio" name="shipMethod" value="standard" checked style="margin-right:8px;"> Standard Australia Post (3–5 business days)</span>
+                <strong>${subtotal >= 150 ? 'Free' : 'A$12.00'}</strong>
+              </label>
+              <label class="pdp-gift-check" style="justify-content:space-between;">
+                <span><input type="radio" name="shipMethod" value="express" style="margin-right:8px;"> Express Australia Post (1–2 business days)</span>
+                <strong>A$20.00</strong>
+              </label>
+            </div>
+
+            <h2 class="kq-h2">Payment</h2>
+            <div class="checkout-placeholder-box" data-payment-gateway="pending" aria-disabled="true" style="margin-bottom:20px;">
+              <strong style="display:block;color:var(--gd2);margin-bottom:6px;">Payment gateway to be connected</strong>
+              <p>Online card and wallet payments (Visa, Mastercard, Amex, Apple Pay, Google Pay) are handled directly through our secure gateway upon launch. No card numbers are stored in this preview.</p>
+              <div style="margin-top:12px;">
+                <label class="sr-only" for="disabledCardInput">Card number placeholder</label>
+                <input id="disabledCardInput" class="kq-input" type="text" disabled value="Payment gateway disabled in preview" aria-label="Payment gateway disabled in preview" style="width:100%;">
+              </div>
+            </div>
+
+            <button type="submit" class="btn" style="width:100%;">Review &amp; Preview Order Confirmation</button>
+          </form>
+
+          <aside class="kq-card-panel" aria-label="Order summary">
+            <h2 class="kq-h2">Order Summary</h2>
+            <div style="margin-bottom:16px;">${summaryItemsHtml}</div>
+
+            ${meta.giftWrap ? `<div class="kq-summary-row"><span>Gift Presentation Note</span><span>Included</span></div>` : ''}
+            ${meta.note ? `<div class="kq-summary-row"><span>Order Note</span><span style="max-width:60%;text-align:right;">${escapeHtml(meta.note)}</span></div>` : ''}
+
+            <div class="kq-field" style="margin:16px 0;">
+              <label for="chkDiscount">Discount / Gift Code</label>
+              <div style="display:flex;gap:8px;">
+                <input class="kq-input" id="chkDiscount" type="text" disabled placeholder="No active discount codes" style="flex:1;">
+                <button type="button" class="btn-outline" disabled>Apply</button>
+              </div>
+            </div>
+
+            <div class="kq-summary-row"><span>Subtotal (AUD)</span><span>${money(subtotal)}</span></div>
+            <div class="kq-summary-row"><span>Shipping</span><span id="chkShipCostText">${subtotal >= 150 ? 'Free (Orders A$150+)' : 'A$12.00'}</span></div>
+            <div class="kq-summary-total"><span>Total (AUD)</span><b id="chkGrandTotal">${money(subtotal + (subtotal >= 150 ? 0 : 12))}</b></div>
+            <p style="font-size:12px;color:var(--mut);margin-top:8px;">By placing an order once live, you agree to our <a href="terms-of-service.html" style="text-decoration:underline;color:var(--gd2);">Terms of Service</a> and <a href="refund-policy.html" style="text-decoration:underline;color:var(--gd2);">Refund Policy</a>.</p>
+          </aside>
+        </div>
+      `;
+
+      document.querySelectorAll('input[name="shipMethod"]').forEach(r => {
+        r.addEventListener('change', () => {
+          const shipFee = r.value === 'express' ? 20 : (subtotal >= 150 ? 0 : 12);
+          const text = shipFee === 0 ? 'Free (Orders A$150+)' : money(shipFee);
+          $('chkShipCostText').textContent = text;
+          $('chkGrandTotal').textContent = money(subtotal + shipFee);
+        });
+      });
+
+      $('checkoutForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const email = $('chkEmail').value.trim();
+        const first = $('chkFirst').value.trim();
+        const last = $('chkLast').value.trim();
+        const addr = $('chkAddr').value.trim();
+        const city = $('chkCity').value.trim();
+        const state = $('chkState').value.trim();
+        const post = $('chkPost').value.trim();
+        const phone = $('chkPhone').value.trim();
+        const shipMethod = (document.querySelector('input[name="shipMethod"]:checked') || {}).value || 'standard';
+
+        let valid = true;
+        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        const postOk = /^\d{4}$/.test(post);
+
+        $('errChkEmail').textContent = emailOk ? '' : 'Enter a valid email address.';
+        $('errChkFirst').textContent = first ? '' : 'First name is required.';
+        $('errChkLast').textContent = last ? '' : 'Last name is required.';
+        $('errChkAddr').textContent = addr ? '' : 'Street address is required.';
+        $('errChkCity').textContent = city ? '' : 'Suburb / City is required.';
+        $('errChkState').textContent = state ? '' : 'Select an Australian state or territory.';
+        $('errChkPost').textContent = postOk ? '' : 'Enter a valid 4-digit Australian postcode.';
+
+        if (!emailOk || !first || !last || !addr || !city || !state || !postOk) valid = false;
+        if (!valid) {
+          toast('Please fix the highlighted checkout fields.');
+          return;
+        }
+
+        const snapshot = {
+          orderNumber: 'KQ-' + String(Date.now()).slice(-6),
+          createdAt: new Date().toISOString(),
+          customer: { email, first, last, addr, city, state, post, phone },
+          shipMethod,
+          meta,
+          items,
+          subtotal,
+          paymentStatus: 'Preview only — payment gateway pending connection'
+        };
+
+        try {
+          localStorage.setItem(KQ_CART.ORDER_KEY, JSON.stringify(snapshot));
+        } catch (err) {
+          // ignore storage issue
+        }
+        KQ_CART.writeCart([]);
+        KQ_CART.writeCartMeta({ note: '', giftWrap: false });
+        location.href = 'order-confirmation.html';
+      });
+    })();
+  </script>
+</body>
+</html>

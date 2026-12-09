@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Your Cart | Kings &amp; Queens Fine Fragrances</title>
+  <meta name="description" content="Review your selected Kings &amp; Queens Pure Extract perfumes, gift wrap options, and shipping progress before checkout.">
+  <link rel="canonical" href="https://kingsandqueensfragrances.com.au/cart.html">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="asset/icon-180x180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#090705">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="cards.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <div class="ann"><a href="shop.html">ROYAL LUXURY PURE EXTRACT ELEMENTS · DISCOVER KINGS &amp; QUEENS</a></div>
+
+  <div class="hw">
+    <header class="hd" id="hd">
+      <div class="hd-in">
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens" width="144" height="60"></a>
+        <ul class="nav">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="shop.html">SHOP</a></li>
+          <li><a href="shop.html?c=her">WOMEN</a></li>
+          <li><a href="shop.html?c=him">MEN</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+        <div class="ics">
+          <button type="button" class="ib" aria-label="Search" onclick="$('sd').classList.toggle('on');$('sq').focus()"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button>
+          <button type="button" class="ib" aria-label="Account" onclick="toast('Log in to your Royal Account')"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+          <button type="button" class="ib" aria-label="Cart" onclick="openCart(true)"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="cb cn" style="display:none">0</span></button>
+        </div>
+        <div class="sd" id="sd">
+          <form class="sf" onsubmit="event.preventDefault();search($('sq').value)"><label class="sr-only" for="sq">Search fragrances</label><input id="sq" type="search" placeholder="Search King’s Gold, Diamond, Ruby…"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button></form>
+        </div>
+      </div>
+      <div class="mh">
+        <button type="button" class="bg" aria-label="Menu" onclick="drawer(true)"><i></i><i></i><i></i></button>
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens" width="130" height="54"></a>
+        <div class="ics">
+          <button type="button" class="ib" aria-label="Search" onclick="drawer(true);setTimeout(()=>$('mq').focus(),300)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button>
+          <button type="button" class="ib" aria-label="Cart" onclick="openCart(true)"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="cb cn" style="display:none">0</span></button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <div class="ov" id="ov" onclick="drawer(false)"></div>
+  <nav class="dr" id="dr" aria-label="Mobile menu">
+    <div class="dr-h"><img src="asset/logo.png" alt="Kings &amp; Queens" width="96" height="40"><button type="button" class="dr-x" aria-label="Close menu" onclick="drawer(false)">✕</button></div>
+    <form class="sf" onsubmit="event.preventDefault();drawer(false);search($('mq').value)"><label class="sr-only" for="mq">Search the collection</label><input id="mq" type="search" placeholder="Search the collection…"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button></form>
+    <a class="l" href="index.html">HOME</a>
+    <a class="l" href="shop.html">SHOP</a>
+    <a class="l" href="shop.html?c=her">WOMEN</a>
+    <a class="l" href="shop.html?c=him">MEN</a>
+    <a class="l" href="about.html">ABOUT</a>
+    <a class="l" href="contact.html">CONTACT US</a>
+    <div class="dr-f">Royal Luxury · Pure Extract Elements</div>
+  </nav>
+
+  <main id="mainContent">
+    <section class="kq-inner-hero">
+      <img src="asset/updated images/Kings Fragrance Set.webp" alt="Kings &amp; Queens Royal Selection" width="1200" height="320">
+      <div class="kq-inner-hero-in">
+        <nav class="kq-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Shopping Cart</span>
+        </nav>
+        <span class="kq-eyebrow">Your Royal Selection</span>
+        <h1 class="kq-h1">Shopping Cart</h1>
+        <p class="kq-lead">Review your bottles, add a complimentary gift note, and proceed to checkout.</p>
+      </div>
+    </section>
+    <div class="kq-wrap kq-section">
+
+      <div id="cartPageHost" aria-live="polite"></div>
+
+      <section style="margin-top:64px;" aria-label="You may also like">
+        <h2 class="kq-h2">You May Also Like</h2>
+        <div class="kq-prod-grid-4" id="cartUpsellGrid"></div>
+      </section>
+
+      <section id="cartRecentSec" style="margin-top:56px;display:none;" aria-label="Recently viewed">
+        <h2 class="kq-h2">Recently Viewed</h2>
+        <div class="kq-prod-grid-4" id="cartRecentGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="ft2" id="contact">
+    <div class="fg">
+      <div class="ft-brand">
+        <img src="asset/logo.png" alt="Kings &amp; Queens" width="160" height="80" style="height:80px;width:auto;margin-bottom:18px">
+        <b>Email:</b>
+        <p class="v"><a href="mailto:info@kingsandqueensfragrances.com.au">info@kingsandqueensfragrances.com.au</a></p>
+        <b>Phone:</b>
+        <p class="v"><a href="tel:+61000000000">+61 000 000 000</a></p>
+        <div class="so">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.9 4 12 4 12 4s-6.9 0-8.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 11.8a29 29 0 0 0 .4 5.3 2.8 2.8 0 0 0 2 2c1.7.4 8.6.4 8.6.4s6.9 0 8.6-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-5.3 29 29 0 0 0-.5-5.4zM9.75 15V8.5l5.75 3.25z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <button type="button" class="ft-acc-btn" onclick="toggleFtAcc(this)"><span>Quick Links</span><span class="ft-acc-icon">+</span></button>
+        <div class="ft-acc-content">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="shop.html?c=him">For Him</a></li>
+            <li><a href="shop.html?c=her">For Her</a></li>
+            <li><a href="sets.html">Gift Sets</a></li>
+            <li><a href="track-order.html">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3>Policy Pages</h3>
+        <button type="button" class="ft-acc-btn" onclick="toggleFtAcc(this)"><span>Policy Pages</span><span class="ft-acc-icon">+</span></button>
+        <div class="ft-acc-content">
+          <ul>
+            <li><a href="shipping-policy.html">Shipping &amp; Delivery</a></li>
+            <li><a href="refund-policy.html">Returns &amp; Refunds</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ft-nl">
+        <h3>Sign Up for Exclusive Privileges</h3>
+        <p class="v" style="margin:0">Receive private invitations, VIP privileges and early access to limited editions.</p>
+        <form class="nl" onsubmit="event.preventDefault();toast('Thank you for joining Kings &amp; Queens.');this.reset()">
+          <label class="sr-only" for="nlEmail">Email address</label>
+          <input id="nlEmail" type="email" placeholder="Email" required><button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="bb">
+      <span>© 2026 Kings &amp; Queens Fine Fragrances. All rights reserved.</span>
+      <span><img src="asset/footer payment icon.png" alt="Payment methods" width="200" height="26" style="height:26px;width:auto;vertical-align:middle;object-fit:contain;border-radius:3px;"></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="qv-overlay" id="qvOverlay" onclick="if(event.target===this)closeQv()">
+    <div class="qv-modal" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+      <button type="button" class="qv-close" onclick="closeQv()" aria-label="Close modal">✕</button>
+      <div class="qv-media"><img id="qvImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Product"></div>
+      <div class="qv-content">
+        <div class="qv-sub" id="qvSub">Kings &amp; Queens · Pure Extract</div>
+        <h2 class="qv-title" id="qvTitle"></h2>
+        <div class="qv-rating" id="qvRating">★ 5.0 / 5</div>
+        <div class="qv-prices"><span class="qv-price-now" id="qvPriceNow">A$120.00</span></div>
+        <div class="qv-opt-note" id="qvOptNote"></div>
+        <a class="qv-full-link" id="qvFullLink" href="product.html">View full product details →</a>
+        <div class="qv-actions-row">
+          <div class="qv-qty"><button type="button" onclick="qvChangeQty(-1)" aria-label="Decrease quantity">−</button><span id="qvQtyVal">1</span><button type="button" onclick="qvChangeQty(1)" aria-label="Increase quantity">+</button></div>
+          <button type="button" class="qv-add-btn" onclick="qvAddToCart()">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="kv" id="kv" onclick="openCart(false)"></div>
+  <aside class="kc" id="kc" aria-label="Cart drawer">
+    <div class="kc-h"><span id="kt">Your Cart (0 items)</span><button type="button" class="kc-x" aria-label="Close cart" onclick="openCart(false)">✕</button></div>
+    <div class="kc-ship">
+      <div id="kcShipMsg">Free shipping across Australia on orders A$150+</div>
+      <div class="kc-ship-bar"><div class="kc-ship-fill" id="kcShipFill"></div></div>
+    </div>
+    <div class="kc-b">
+      <div id="ki" aria-live="polite"></div>
+      <section class="al" id="alSection">
+        <div class="al-header">
+          <h4>You May Also Like</h4>
+          <div class="al-nav"><button type="button" id="alPrev" aria-label="Previous upsell" onclick="stepUpsell(-1)">‹</button><button type="button" id="alNext" aria-label="Next upsell" onclick="stepUpsell(1)">›</button></div>
+        </div>
+        <div class="row" id="kr"></div>
+      </section>
+    </div>
+    <footer class="kc-f">
+      <div class="tot" onclick="$('kb').classList.toggle('on')"><span>Estimated Total</span><div class="r"><b id="kn">A$0.00</b></div></div>
+      <div class="bk2" id="kb"></div>
+      <div class="kc-actions">
+        <button type="button" class="btn" onclick="checkout()">ORDER NOW</button>
+        <a href="cart.html" style="text-align:center;font-family:'Manrope',sans-serif;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gd2);text-decoration:underline;text-underline-offset:4px;">View Full Cart</a>
+      </div>
+    </footer>
+  </aside>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="site-config.js"></script>
+  <script src="products.js"></script>
+  <script src="pages.js"></script>
+  <script>
+    (function () {
+      const host = $('cartPageHost');
+      const upsellGrid = $('cartUpsellGrid');
+
+      function renderCartPage() {
+        const items = KQ_CART.readCart();
+        const meta = KQ_CART.readCartMeta();
+        const subtotal = items.reduce((s, i) => s + Number(i.price) * Number(i.qty), 0);
+
+        if (!items.length) {
+          host.innerHTML = `
+            <div class="kq-empty-state">
+              <h2>Your Cart is Empty</h2>
+              <p>Discover our handcrafted Australian Pure Extract bottles, Complete Sets, and Carry-On 3-Packs.</p>
+              <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+                <a class="btn" href="shop.html">Explore Collection</a>
+                <a class="btn-outline" href="sets.html">View Gift Sets</a>
+              </div>
+            </div>`;
+        } else {
+          host.innerHTML = `
+            <div class="cart-page-grid">
+              <div class="kq-card-panel">
+                <div class="pdp-ship-box" style="margin-bottom:18px;">
+                  <div id="cpShipMsg"></div>
+                  <div class="kc-ship-bar"><div class="kc-ship-fill" id="cpShipFill"></div></div>
+                </div>
+                <div>
+                  ${items.map((i, k) => `
+                    <div class="cart-table-item">
+                      <a href="product.html?id=${encodeURIComponent(i.id)}">
+                        <img src="${escapeHtml(i.img)}" alt="${escapeHtml(i.name)}" width="96" height="112">
+                      </a>
+                      <div>
+                        <h2 style="font-size:22px;margin-bottom:4px;"><a href="product.html?id=${encodeURIComponent(i.id)}">${escapeHtml(i.name)}</a></h2>
+                        <div style="font-size:12.5px;color:var(--mut);margin-bottom:10px;">${escapeHtml(i.opt === '100ml' ? '100ml Bottle' : i.opt)} · ${money(i.price)} each</div>
+                        <div style="display:flex;align-items:center;gap:12px;">
+                          <div class="qt">
+                            <button type="button" aria-label="Decrease quantity of ${escapeHtml(i.name)}" onclick="qty(${k},-1)">−</button>
+                            <span>${i.qty}</span>
+                            <button type="button" aria-label="Increase quantity of ${escapeHtml(i.name)}" onclick="qty(${k},1)">+</button>
+                          </div>
+                          <button type="button" class="shop-clear-btn" onclick="removeCartItem(${k})">Remove</button>
+                        </div>
+                      </div>
+                      <div style="text-align:right;">
+                        <strong style="font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--gd2);">${money(i.price * i.qty)}</strong>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <aside class="kq-card-panel" aria-label="Order summary">
+                <h2 class="kq-h2">Order Summary</h2>
+                <div class="kq-field" style="margin-bottom:14px;">
+                  <label for="cartNoteInput">Order Note / Gift Message</label>
+                  <textarea id="cartNoteInput" class="kq-textarea" placeholder="Optional delivery note or handwritten card message…">${escapeHtml(meta.note)}</textarea>
+                </div>
+                <label class="pdp-gift-check" style="margin-bottom:18px;">
+                  <input type="checkbox" id="cartGiftWrapInput" ${meta.giftWrap ? 'checked' : ''}>
+                  <span>Include complimentary royal gift presentation note</span>
+                </label>
+
+                <div class="kq-summary-row"><span>Subtotal</span><span>${money(subtotal)}</span></div>
+                <div class="kq-summary-row"><span>Shipping (Australia)</span><span>Calculated at checkout</span></div>
+                <div class="kq-summary-total"><span>Estimated Total</span><b>${money(subtotal)}</b></div>
+
+                <a class="btn" href="checkout.html" style="width:100%;margin-top:12px;">PROCEED TO CHECKOUT</a>
+                <a class="btn-outline" href="shop.html" style="width:100%;margin-top:10px;">Continue Shopping</a>
+
+                <div class="pdp-trust-grid" style="margin-top:18px;">
+                  <div class="pdp-trust-item"><span>Secure Australian Funnel</span></div>
+                  <div class="pdp-trust-item"><span>ACL Consumer Protections</span></div>
+                </div>
+              </aside>
+            </div>
+          `;
+          kqUpdateShippingProgress(subtotal, $('cpShipMsg'), $('cpShipFill'));
+          $('cartNoteInput').addEventListener('input', e => KQ_CART.writeCartMeta({ note: e.target.value }));
+          $('cartGiftWrapInput').addEventListener('change', e => KQ_CART.writeCartMeta({ giftWrap: e.target.checked }));
+        }
+
+        const recs = prods.filter(p => !items.some(i => i.name === p.name)).slice(0, 4);
+        upsellGrid.innerHTML = (recs.length ? recs : prods.slice(0, 4)).map(kqRenderCard).join('');
+
+        const recentSec = $('cartRecentSec');
+        const recentGrid = $('cartRecentGrid');
+        if (recentSec && recentGrid) {
+          const recentList = KQ_CART.getRecentlyViewed().slice(0, 4);
+          if (recentList.length) {
+            recentSec.style.display = 'block';
+            recentGrid.innerHTML = recentList.map(kqRenderCard).join('');
+          } else {
+            recentSec.style.display = 'none';
+          }
+        }
+      }
+
+      document.addEventListener('DOMContentLoaded', renderCartPage);
+      document.addEventListener('kq:cart-updated', renderCartPage);
+    })();
+  </script>
+</body>
+</html>

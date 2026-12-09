@@ -1,0 +1,231 @@
+/* =====================================================================
+   Kings & Queens Fine Fragrances — Shared Product Cards CSS
+   Identical royal card presentation across Home, Shop, Collections,
+   Search Results, and Product Cross-Sells.
+   ===================================================================== */
+
+.cd {
+  background: linear-gradient(160deg, #1D1509 0%, #0E0A06 100%);
+  border: 1px solid var(--ln);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color .3s ease, box-shadow .3s ease;
+  position: relative;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(246, 230, 174, .08);
+}
+
+.cd:hover {
+  border-color: rgba(246, 230, 174, .7);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, .65), 0 0 0 1px rgba(226, 190, 104, .25), 0 0 36px rgba(188, 143, 69, .18);
+}
+
+.cd-im {
+  position: relative;
+  background: #0B0806;
+  aspect-ratio: 1 / 1.05;
+  width: 100%;
+  overflow: hidden;
+  display: block;
+  border-radius: 4px 4px 0 0;
+}
+
+.cd-im::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(138, 94, 43, .45);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.cd-im a.cd-link-img {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.cd-im img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.cd-im .img-main {
+  z-index: 1;
+  opacity: 1;
+  transition: opacity .35s ease;
+}
+
+.cd-im .img-hover {
+  z-index: 2;
+  opacity: 0;
+  transition: opacity .35s ease;
+  pointer-events: none;
+}
+
+.cd:hover .cd-im .img-hover {
+  opacity: 1;
+}
+
+.cd-qv {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 4;
+  min-height: 36px;
+  padding: 6px 11px;
+  border: 1px solid rgba(226, 190, 104, .6);
+  background: rgba(9, 7, 5, .86);
+  color: var(--cream);
+  border-radius: 2px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  opacity: .92;
+  transition: background-color .2s, color .2s, border-color .2s;
+}
+
+.cd-qv:hover {
+  background: #E2BE68;
+  color: #090705;
+  border-color: #E2BE68;
+}
+
+.cd-i {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.rt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--mut);
+}
+
+.rt svg {
+  width: 13px;
+  height: 13px;
+  fill: #E2BE68;
+}
+
+.cd-lbl {
+  display: inline-block;
+  align-self: flex-start;
+  font-family: 'Manrope', sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--gd);
+  background: rgba(210, 169, 80, .09);
+  border: 1px solid rgba(210, 169, 80, .32);
+  border-radius: 3px;
+  padding: 3px 8px;
+}
+
+.nm {
+  font-family: 'Manrope', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--cream);
+}
+
+.nm a {
+  color: inherit;
+}
+
+.nm a:hover {
+  color: var(--gd2);
+}
+
+.cd-notes {
+  font-size: 12px;
+  color: var(--mut);
+  line-height: 1.45;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pr {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  margin-top: 2px;
+}
+
+.pr b {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--gd2);
+}
+
+.cd .btn {
+  margin-top: auto;
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 16px;
+}
+
+/* Grids for Inner Storefront Pages */
+.kq-prod-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.kq-prod-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+@media (max-width: 1024px) {
+  .kq-prod-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .kq-prod-grid,
+  .kq-prod-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .cd-i {
+    padding: 12px 12px 14px;
+    gap: 8px;
+  }
+
+  .nm {
+    font-size: 14px;
+  }
+
+  .pr b {
+    font-size: 21px;
+  }
+
+  .cd .btn {
+    font-size: 11px;
+    letter-spacing: .08em;
+    padding: 10px 10px;
+  }
+}

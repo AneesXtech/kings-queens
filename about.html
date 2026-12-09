@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About Kings &amp; Queens | Australian Fine Fragrance House</title>
+  <meta name="description" content="A signature of modern royalty. Kings &amp; Queens is an Australian fine fragrance house crafted in small batches for Him and for Her.">
+  <link rel="canonical" href="https://kingsandqueensfragrances.com.au/about.html">
+  <meta property="og:title" content="About Kings &amp; Queens | A Signature of Modern Royalty">
+  <meta property="og:description" content="Where luxury and elegance meet in every drop. An Australian fine fragrance house for Him and for Her.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kingsandqueensfragrances.com.au/about.html">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="asset/icon-180x180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#090705">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="cards.css">
+  <link rel="stylesheet" href="pages.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kingsandqueensfragrances.com.au/" },
+      { "@type": "ListItem", "position": 2, "name": "About", "item": "https://kingsandqueensfragrances.com.au/about.html" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <div class="ann"><a href="shop.html">ROYAL LUXURY PURE EXTRACT ELEMENTS · DISCOVER KINGS &amp; QUEENS</a></div>
+
+  <div class="hw">
+    <header class="hd" id="hd">
+      <div class="hd-in">
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens" width="144" height="60"></a>
+        <ul class="nav">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="shop.html">SHOP</a></li>
+          <li><a href="shop.html?c=her">WOMEN</a></li>
+          <li><a href="shop.html?c=him">MEN</a></li>
+          <li><a href="about.html" aria-current="page">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+        <div class="ics">
+          <button type="button" class="ib" aria-label="Search" onclick="$('sd').classList.toggle('on');$('sq').focus()"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button>
+          <button type="button" class="ib" aria-label="Account" onclick="toast('Log in to your Royal Account')"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+          <button type="button" class="ib" aria-label="Cart" onclick="openCart(true)"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="cb cn" style="display:none">0</span></button>
+        </div>
+        <div class="sd" id="sd">
+          <form class="sf" onsubmit="event.preventDefault();search($('sq').value)"><label class="sr-only" for="sq">Search fragrances</label><input id="sq" type="search" placeholder="Search King’s Gold, Diamond, Ruby…"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button></form>
+        </div>
+      </div>
+      <div class="mh">
+        <button type="button" class="bg" aria-label="Menu" onclick="drawer(true)"><i></i><i></i><i></i></button>
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens" width="130" height="54"></a>
+        <div class="ics">
+          <button type="button" class="ib" aria-label="Search" onclick="drawer(true);setTimeout(()=>$('mq').focus(),300)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button>
+          <button type="button" class="ib" aria-label="Cart" onclick="openCart(true)"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="cb cn" style="display:none">0</span></button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <div class="ov" id="ov" onclick="drawer(false)"></div>
+  <nav class="dr" id="dr" aria-label="Mobile menu">
+    <div class="dr-h"><img src="asset/logo.png" alt="Kings &amp; Queens" width="96" height="40"><button type="button" class="dr-x" aria-label="Close menu" onclick="drawer(false)">✕</button></div>
+    <form class="sf" onsubmit="event.preventDefault();drawer(false);search($('mq').value)"><label class="sr-only" for="mq">Search the collection</label><input id="mq" type="search" placeholder="Search the collection…"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button></form>
+    <a class="l" href="index.html">HOME</a>
+    <a class="l" href="shop.html">SHOP</a>
+    <a class="l" href="shop.html?c=her">WOMEN</a>
+    <a class="l" href="shop.html?c=him">MEN</a>
+    <a class="l" href="about.html">ABOUT</a>
+    <a class="l" href="contact.html">CONTACT US</a>
+    <div class="dr-f">Royal Luxury · Pure Extract Elements</div>
+  </nav>
+
+  <main id="mainContent">
+    <section class="about-hero">
+      <img src="asset/story-hall.webp" alt="Kings &amp; Queens Royal Crowns in Palace Ballroom" width="1200" height="896">
+      <div class="about-hero-in">
+        <span class="about-eyebrow">Kings &amp; Queens Fine Fragrances</span>
+        <h1>A signature of modern royalty.</h1>
+        <p>An Australian fine fragrance house crafting Pure Extract creations for Him and for Her.</p>
+      </div>
+    </section>
+
+    <div class="kq-wrap">
+      <!-- Our Story -->
+      <section class="about-band-first" aria-labelledby="storyHeading">
+        <div class="about-split">
+          <div class="about-prose">
+            <span class="about-eyebrow" style="margin-bottom:0;">Our Story</span>
+            <p class="about-quote" id="storyHeading">“Where luxury and elegance meet in every drop.”</p>
+            <p>Kings &amp; Queens Fine Fragrances was created in Australia for individuals who value composure over noise. Every formulation is crafted in small batches and bottled in heavy architectural glass bearing the KQ crest.</p>
+            <p>Across both the Kings and Queens wardrobes, our Pure Extract oils are composed for balanced projection, longevity on skin, and quiet distinction from morning through evening.</p>
+            <div class="about-house-sign">
+              <strong>Kings &amp; Queens Atelier</strong>
+              <span>Crafted by Our Company Founder in Australia</span>
+            </div>
+          </div>
+          <div class="about-diptych" aria-label="Kings and Queens Collections">
+            <div class="about-diptych-frame">
+              <img src="asset/updated images/Mens Collection Banner.webp" alt="Kings Collection — Silver, Gold and Bronze" width="600" height="720" loading="lazy">
+            </div>
+            <div class="about-diptych-frame">
+              <img src="asset/updated images/Woomen Collection Banner.webp" alt="Queens Collection — Ruby, Diamond and Emerald" width="600" height="720" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prestige. Precision. Presence. -->
+      <section class="about-band" aria-labelledby="voiceHeading">
+        <span class="about-eyebrow">Brand Voice · Assured, Never Loud</span>
+        <h2 class="kq-h2" id="voiceHeading">Prestige. Precision. Presence.</h2>
+        <div class="about-pillars">
+          <article class="about-pillar">
+            <span class="about-num">01</span>
+            <h3>Prestige</h3>
+            <p>True luxury feels calm and unmistakable. Sculpted flacons, brushed metallic finishes, and measured gold detailing express royalty without shouting for attention.</p>
+          </article>
+          <article class="about-pillar">
+            <span class="about-num">02</span>
+            <h3>Precision</h3>
+            <p>Each fragrance is balanced drop by drop in bespoke small Australian batches so crisp openings settle gracefully into rich, resonant woods, musks, and florals.</p>
+          </article>
+          <article class="about-pillar">
+            <span class="about-num">03</span>
+            <h3>Presence</h3>
+            <p>Assured, never loud. Pure Extract concentration composed to settle close and linger effortlessly long after you leave the room.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Six Fragrances, One House -->
+      <section class="about-band" aria-labelledby="sixHeading">
+        <span class="about-eyebrow">The Signature Wardrobe</span>
+        <h2 class="kq-h2" id="sixHeading">Six Fragrances, One House</h2>
+        <p class="kq-lead">Three creations for Him and three jewel-toned editions for Her — crafted under one Australian house.</p>
+        <div class="about-six-grid">
+          <a class="about-bottle-item" href="product.html?id=101">
+            <div class="about-bottle-img"><img src="asset/updated images/bottle-kings-gold.webp" alt="King’s Gold 100ml Bottle" width="400" height="424" loading="lazy"></div>
+            <div class="about-bottle-meta">
+              <span class="about-bottle-tag">Kings · For Him</span>
+              <h3>King’s Gold</h3>
+              <p>Warm Radiant Amber · Royal Musk</p>
+            </div>
+          </a>
+          <a class="about-bottle-item" href="product.html?id=102">
+            <div class="about-bottle-img"><img src="asset/updated images/bottle-kings-silver.webp" alt="King’s Silver 100ml Bottle" width="400" height="424" loading="lazy"></div>
+            <div class="about-bottle-meta">
+              <span class="about-bottle-tag">Kings · For Him</span>
+              <h3>King’s Silver</h3>
+              <p>Faceted Citrus · Crisp Vetiver</p>
+            </div>
+          </a>
+          <a class="about-bottle-item" href="product.html?id=103">
+            <div class="about-bottle-img"><img src="asset/updated images/bottle-kings-bronze.webp" alt="King’s Bronze 100ml Bottle" width="400" height="424" loading="lazy"></div>
+            <div class="about-bottle-meta">
+              <span class="about-bottle-tag">Kings · For Him</span>
+              <h3>King’s Bronze</h3>
+              <p>Deep Agarwood · Warm Smoke</p>
+            </div>
+          </a>
+          <a class="about-bottle-item" href="product.html?id=201">
+            <div class="about-bottle-img"><img src="asset/updated images/bottle-queens-diamond.webp" alt="Queen’s Diamond 100ml Bottle" width="400" height="424" loading="lazy"></div>
+            <div class="about-bottle-meta">
+              <span class="about-bottle-tag">Queens · For Her</span>
+              <h3>Queen’s Diamond</h3>
+              <p>Luminous Floral · Rare Woods</p>
+            </div>
+          </a>
+          <a class="about-bottle-item" href="product.html?id=202">
+            <div class="about-bottle-img"><img src="asset/updated images/bottle-queens-ruby.webp" alt="Queen’s Ruby 100ml Bottle" width="400" height="424" loading="lazy"></div>
+            <div class="about-bottle-meta">
+              <span class="about-bottle-tag">Queens · For Her</span>
+              <h3>Queen’s Ruby</h3>
+              <p>Ruby Rose · Sultry Vanilla</p>
+            </div>
+          </a>
+          <a class="about-bottle-item" href="product.html?id=203">
+            <div class="about-bottle-img"><img src="asset/updated images/bottle-queens-emerald.webp" alt="Queen’s Emerald 100ml Bottle" width="400" height="424" loading="lazy"></div>
+            <div class="about-bottle-meta">
+              <span class="about-bottle-tag">Queens · For Her</span>
+              <h3>Queen’s Emerald</h3>
+              <p>Mystic Luxe · Velvety Green</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Mission & Vision -->
+      <section class="about-band" aria-labelledby="missionHeading">
+        <div class="about-split">
+          <div class="about-diptych" aria-label="Kings and Queens Complete Gift Sets">
+            <div class="about-diptych-frame square">
+              <img src="asset/updated images/Kings Fragrance Set.webp" alt="Kings Complete Set 3 × 100ml presentation box" width="600" height="624" loading="lazy">
+            </div>
+            <div class="about-diptych-frame square">
+              <img src="asset/updated images/Queens  Fragrance Set.webp" alt="Queens Complete Set 3 × 100ml presentation box" width="600" height="624" loading="lazy">
+            </div>
+          </div>
+          <div class="about-mv-col" id="missionHeading">
+            <div class="about-mv-block">
+              <span class="about-eyebrow" style="margin-bottom:8px;">Our Mission</span>
+              <h3>Wearable Royal Craft</h3>
+              <p>To formulate small-batch Australian Pure Extract fragrances crafted by our company founder that pair artisanal quality and distinguished vessel design with effortless wearability for Him and for Her.</p>
+            </div>
+            <div class="about-mv-block">
+              <span class="about-eyebrow" style="margin-bottom:8px;">Our Vision</span>
+              <h3>An Enduring Modern House</h3>
+              <p>To grow Kings &amp; Queens thoughtfully across Australia and beyond into a respected destination for fine fragrance, daily body ritual, and understated home luxury.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Where We Are Heading -->
+      <section class="about-band" aria-labelledby="roadmapHeading">
+        <span class="about-eyebrow">Looking Ahead</span>
+        <h2 class="kq-h2" id="roadmapHeading">Where We Are Heading</h2>
+        <div class="about-roadmap">
+          <div>
+            <span class="about-stage-marker">I · Now</span>
+            <h3>Six Signature Fragrances</h3>
+            <p>Our founding wardrobe is available today: King’s Gold, Silver, and Bronze for Him alongside Queen’s Diamond, Ruby, and Emerald for Her in 100ml flacons, Complete Sets, and Carry-On 3-Packs.</p>
+          </div>
+          <div>
+            <span class="about-stage-marker">II · Next</span>
+            <h3>Royal Discovery Set</h3>
+            <p>In preparation: a curated Royal Discovery Set enabling new clients to wear all six Kings &amp; Queens compositions on skin at home before selecting their full 100ml bottle.</p>
+          </div>
+          <div>
+            <span class="about-stage-marker">III · Later</span>
+            <h3>Skincare, Soaps, Home &amp; Wholesale</h3>
+            <p>Future releases will thoughtfully extend the house into luxury bath &amp; body skincare, fine-milled artisan soaps, scented home fragrance, and curated boutique wholesale.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Final Call To Action -->
+    <section class="about-cta-band" aria-label="Explore Kings and Queens">
+      <span class="about-eyebrow" style="margin-bottom:0;">Experience Kings &amp; Queens</span>
+      <h2 class="kq-h2 centered" style="margin-bottom:4px;">Find Your Signature</h2>
+      <p class="kq-lead">Explore our six Pure Extract compositions or reach out to our concierge team for personal fragrance guidance.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:8px;">
+        <a class="btn" href="shop.html">SHOP COLLECTION</a>
+        <a class="btn-outline" href="contact.html">CONTACT US</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft2" id="contact">
+    <div class="fg">
+      <div class="ft-brand">
+        <img src="asset/logo.png" alt="Kings &amp; Queens" width="160" height="80" style="height:80px;width:auto;margin-bottom:18px">
+        <b>Email:</b>
+        <p class="v"><a href="mailto:info@kingsandqueensfragrances.com.au">info@kingsandqueensfragrances.com.au</a></p>
+        <b>Phone:</b>
+        <p class="v"><a href="tel:+61000000000">+61 000 000 000</a></p>
+        <div class="so">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.9 4 12 4 12 4s-6.9 0-8.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 11.8a29 29 0 0 0 .4 5.3 2.8 2.8 0 0 0 2 2c1.7.4 8.6.4 8.6.4s6.9 0 8.6-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-5.3 29 29 0 0 0-.5-5.4zM9.75 15V8.5l5.75 3.25z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <button type="button" class="ft-acc-btn" onclick="toggleFtAcc(this)"><span>Quick Links</span><span class="ft-acc-icon">+</span></button>
+        <div class="ft-acc-content">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="shop.html?c=him">For Him</a></li>
+            <li><a href="shop.html?c=her">For Her</a></li>
+            <li><a href="sets.html">Gift Sets</a></li>
+            <li><a href="track-order.html">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3>Policy Pages</h3>
+        <button type="button" class="ft-acc-btn" onclick="toggleFtAcc(this)"><span>Policy Pages</span><span class="ft-acc-icon">+</span></button>
+        <div class="ft-acc-content">
+          <ul>
+            <li><a href="shipping-policy.html">Shipping &amp; Delivery</a></li>
+            <li><a href="refund-policy.html">Returns &amp; Refunds</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ft-nl">
+        <h3>Sign Up for Exclusive Privileges</h3>
+        <p class="v" style="margin:0">Receive private invitations, VIP privileges and early access to limited editions.</p>
+        <form class="nl" onsubmit="event.preventDefault();toast('Thank you for joining Kings &amp; Queens.');this.reset()">
+          <label class="sr-only" for="nlEmail">Email address</label>
+          <input id="nlEmail" type="email" placeholder="Email" required><button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="bb">
+      <span>© 2026 Kings &amp; Queens Fine Fragrances. All rights reserved.</span>
+      <span><img src="asset/footer payment icon.png" alt="Payment methods" width="200" height="26" style="height:26px;width:auto;vertical-align:middle;object-fit:contain;border-radius:3px;"></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="kv" id="kv" onclick="openCart(false)"></div>
+  <aside class="kc" id="kc" aria-label="Cart drawer">
+    <div class="kc-h"><span id="kt">Your Cart (0 items)</span><button type="button" class="kc-x" aria-label="Close cart" onclick="openCart(false)">✕</button></div>
+    <div class="kc-ship">
+      <div id="kcShipMsg">Free shipping across Australia on orders A$150+</div>
+      <div class="kc-ship-bar"><div class="kc-ship-fill" id="kcShipFill"></div></div>
+    </div>
+    <div class="kc-b">
+      <div id="ki" aria-live="polite"></div>
+      <section class="al" id="alSection">
+        <div class="al-header">
+          <h4>You May Also Like</h4>
+          <div class="al-nav"><button type="button" id="alPrev" aria-label="Previous upsell" onclick="stepUpsell(-1)">‹</button><button type="button" id="alNext" aria-label="Next upsell" onclick="stepUpsell(1)">›</button></div>
+        </div>
+        <div class="row" id="kr"></div>
+      </section>
+    </div>
+    <footer class="kc-f">
+      <div class="tot" onclick="$('kb').classList.toggle('on')"><span>Estimated Total</span><div class="r"><b id="kn">A$0.00</b></div></div>
+      <div class="bk2" id="kb"></div>
+      <div class="kc-actions">
+        <button type="button" class="btn" onclick="checkout()">ORDER NOW</button>
+        <a href="cart.html" style="text-align:center;font-family:'Manrope',sans-serif;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gd2);text-decoration:underline;text-underline-offset:4px;">View Full Cart</a>
+      </div>
+    </footer>
+  </aside>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="site-config.js"></script>
+  <script src="products.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>

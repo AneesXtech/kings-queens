@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Order Confirmation | Kings &amp; Queens Fine Fragrances</title>
+  <meta name="description" content="Order summary confirmation from Kings &amp; Queens Fine Fragrances.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://kingsandqueensfragrances.com.au/order-confirmation.html">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="asset/icon-180x180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#090705">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="stylesheet" href="cards.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <div class="ann"><a href="shop.html">ROYAL LUXURY PURE EXTRACT ELEMENTS · DISCOVER KINGS &amp; QUEENS</a></div>
+
+  <div class="hw">
+    <header class="hd" id="hd">
+      <div class="hd-in">
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens" width="144" height="60"></a>
+        <ul class="nav">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="shop.html">SHOP</a></li>
+          <li><a href="shop.html?c=her">WOMEN</a></li>
+          <li><a href="shop.html?c=him">MEN</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+        <div class="ics">
+          <button type="button" class="ib" aria-label="Search" onclick="$('sd').classList.toggle('on');$('sq').focus()"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button>
+          <button type="button" class="ib" aria-label="Account" onclick="toast('Log in to your Royal Account')"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+          <button type="button" class="ib" aria-label="Cart" onclick="openCart(true)"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="cb cn" style="display:none">0</span></button>
+        </div>
+        <div class="sd" id="sd">
+          <form class="sf" onsubmit="event.preventDefault();search($('sq').value)"><label class="sr-only" for="sq">Search fragrances</label><input id="sq" type="search" placeholder="Search King’s Gold, Diamond, Ruby…"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button></form>
+        </div>
+      </div>
+      <div class="mh">
+        <button type="button" class="bg" aria-label="Menu" onclick="drawer(true)"><i></i><i></i><i></i></button>
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens" width="130" height="54"></a>
+        <div class="ics">
+          <button type="button" class="ib" aria-label="Search" onclick="drawer(true);setTimeout(()=>$('mq').focus(),300)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button>
+          <button type="button" class="ib" aria-label="Cart" onclick="openCart(true)"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="cb cn" style="display:none">0</span></button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <div class="ov" id="ov" onclick="drawer(false)"></div>
+  <nav class="dr" id="dr" aria-label="Mobile menu">
+    <div class="dr-h"><img src="asset/logo.png" alt="Kings &amp; Queens" width="96" height="40"><button type="button" class="dr-x" aria-label="Close menu" onclick="drawer(false)">✕</button></div>
+    <form class="sf" onsubmit="event.preventDefault();drawer(false);search($('mq').value)"><label class="sr-only" for="mq">Search the collection</label><input id="mq" type="search" placeholder="Search the collection…"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></button></form>
+    <a class="l" href="index.html">HOME</a>
+    <a class="l" href="shop.html">SHOP</a>
+    <a class="l" href="shop.html?c=her">WOMEN</a>
+    <a class="l" href="shop.html?c=him">MEN</a>
+    <a class="l" href="about.html">ABOUT</a>
+    <a class="l" href="contact.html">CONTACT US</a>
+    <div class="dr-f">Royal Luxury · Pure Extract Elements</div>
+  </nav>
+
+  <main id="mainContent">
+    <section class="kq-inner-hero">
+      <img src="asset/story-hall.webp" alt="Kings &amp; Queens Order Confirmation" width="1200" height="320">
+      <div class="kq-inner-hero-in">
+        <nav class="kq-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Order Confirmation</span>
+        </nav>
+        <span class="kq-eyebrow">Royal Dispatch</span>
+        <h1 class="kq-h1">Order Confirmation</h1>
+        <p class="kq-lead">Review your Kings &amp; Queens order summary and delivery details below.</p>
+      </div>
+    </section>
+
+    <div class="kq-wrap kq-section">
+      <div id="confirmHost"></div>
+    </div>
+  </main>
+
+  <footer class="ft2" id="contact">
+    <div class="fg">
+      <div class="ft-brand">
+        <img src="asset/logo.png" alt="Kings &amp; Queens" width="160" height="80" style="height:80px;width:auto;margin-bottom:18px">
+        <b>Email:</b>
+        <p class="v"><a href="mailto:info@kingsandqueensfragrances.com.au">info@kingsandqueensfragrances.com.au</a></p>
+        <b>Phone:</b>
+        <p class="v"><a href="tel:+61000000000">+61 000 000 000</a></p>
+        <div class="so">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.9 4 12 4 12 4s-6.9 0-8.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 11.8a29 29 0 0 0 .4 5.3 2.8 2.8 0 0 0 2 2c1.7.4 8.6.4 8.6.4s6.9 0 8.6-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-5.3 29 29 0 0 0-.5-5.4zM9.75 15V8.5l5.75 3.25z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <button type="button" class="ft-acc-btn" onclick="toggleFtAcc(this)"><span>Quick Links</span><span class="ft-acc-icon">+</span></button>
+        <div class="ft-acc-content">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="shop.html?c=him">For Him</a></li>
+            <li><a href="shop.html?c=her">For Her</a></li>
+            <li><a href="sets.html">Gift Sets</a></li>
+            <li><a href="track-order.html">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3>Policy Pages</h3>
+        <button type="button" class="ft-acc-btn" onclick="toggleFtAcc(this)"><span>Policy Pages</span><span class="ft-acc-icon">+</span></button>
+        <div class="ft-acc-content">
+          <ul>
+            <li><a href="shipping-policy.html">Shipping &amp; Delivery</a></li>
+            <li><a href="refund-policy.html">Returns &amp; Refunds</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ft-nl">
+        <h3>Sign Up for Exclusive Privileges</h3>
+        <p class="v" style="margin:0">Receive private invitations, VIP privileges and early access to limited editions.</p>
+        <form class="nl" onsubmit="event.preventDefault();toast('Thank you for joining Kings &amp; Queens.');this.reset()">
+          <label class="sr-only" for="nlEmail">Email address</label>
+          <input id="nlEmail" type="email" placeholder="Email" required><button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="bb">
+      <span>© 2026 Kings &amp; Queens Fine Fragrances. All rights reserved.</span>
+      <span><img src="asset/footer payment icon.png" alt="Payment methods" width="200" height="26" style="height:26px;width:auto;vertical-align:middle;object-fit:contain;border-radius:3px;"></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="kv" id="kv" onclick="openCart(false)"></div>
+  <aside class="kc" id="kc" aria-label="Cart drawer">
+    <div class="kc-h"><span id="kt">Your Cart (0 items)</span><button type="button" class="kc-x" aria-label="Close cart" onclick="openCart(false)">✕</button></div>
+    <div class="kc-ship">
+      <div id="kcShipMsg">Free shipping across Australia on orders A$150+</div>
+      <div class="kc-ship-bar"><div class="kc-ship-fill" id="kcShipFill"></div></div>
+    </div>
+    <div class="kc-b"><div id="ki" aria-live="polite"></div></div>
+    <footer class="kc-f">
+      <div class="tot" onclick="$('kb').classList.toggle('on')"><span>Estimated Total</span><div class="r"><b id="kn">A$0.00</b></div></div>
+      <div class="bk2" id="kb"></div>
+      <div class="kc-actions"><a class="btn" href="shop.html">Continue Shopping</a></div>
+    </footer>
+  </aside>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="site-config.js"></script>
+  <script src="products.js"></script>
+  <script src="pages.js"></script>
+  <script>
+    (function () {
+      const host = $('confirmHost');
+      let snap = null;
+      try {
+        const raw = localStorage.getItem(KQ_CART.ORDER_KEY);
+        snap = raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        snap = null;
+      }
+
+      if (!snap || !Array.isArray(snap.items)) {
+        host.innerHTML = `
+          <div class="kq-empty-state">
+            <h1>No Recent Order Found</h1>
+            <p>Start browsing our royal fragrances or visit Order Tracking if you already have an order reference.</p>
+            <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+              <a class="btn" href="shop.html">Shop Collection</a>
+              <a class="btn-outline" href="track-order.html">Track Order</a>
+            </div>
+          </div>`;
+        return;
+      }
+
+      const c = snap.customer || {};
+      host.innerHTML = `
+        <header class="kq-page-head">
+          <span class="kq-eyebrow">Reference #${escapeHtml(snap.orderNumber)}</span>
+          <h1 class="kq-h1">Thank You, ${escapeHtml(c.first || 'Guest')}</h1>
+          <p class="kq-lead">Your order preview has been recorded. Payment processing and dispatch emails go live upon store launch.</p>
+        </header>
+
+        <div class="checkout-grid">
+          <section class="kq-card-panel">
+            <h2 class="kq-h2">Delivery &amp; Next Steps</h2>
+            <div style="display:grid;gap:14px;font-size:14px;color:#D8CBB0;margin-bottom:22px;">
+              <div><strong style="color:var(--gd2);">Contact:</strong> ${escapeHtml(c.email || '')} ${c.phone ? '· ' + escapeHtml(c.phone) : ''}</div>
+              <div><strong style="color:var(--gd2);">Shipping To:</strong> ${escapeHtml(`${c.first} ${c.last}`)}, ${escapeHtml(c.addr)}, ${escapeHtml(c.city)} ${escapeHtml(c.state)} ${escapeHtml(c.post)}, Australia</div>
+              <div><strong style="color:var(--gd2);">Shipping Method:</strong> ${snap.shipMethod === 'express' ? 'Express Australia Post (1–2 business days)' : 'Standard Australia Post (3–5 business days)'}</div>
+              <div><strong style="color:var(--gd2);">Payment Status:</strong> ${escapeHtml(snap.paymentStatus)}</div>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a class="btn" href="shop.html">Continue Shopping</a>
+              <a class="btn-outline" href="track-order.html">Track Order</a>
+            </div>
+          </section>
+
+          <aside class="kq-card-panel">
+            <h2 class="kq-h2">Order Summary</h2>
+            ${snap.items.map(i => `
+              <div style="display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(210,169,80,.14);">
+                <img src="${escapeHtml(i.img)}" alt="${escapeHtml(i.name)}" width="54" height="64" style="width:54px;height:64px;object-fit:cover;border-radius:3px;border:1px solid var(--ln);">
+                <div style="flex:1;">
+                  <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;">${escapeHtml(i.name)}</div>
+                  <div style="font-size:12px;color:var(--mut);">${escapeHtml(i.opt)} × ${i.qty}</div>
+                </div>
+                <strong style="color:var(--gd2);">${money(i.price * i.qty)}</strong>
+              </div>
+            `).join('')}
+            <div class="kq-summary-total"><span>Total (AUD)</span><b>${money(snap.subtotal)}</b></div>
+          </aside>
+        </div>
+      `;
+    })();
+  </script>
+</body>
+</html>

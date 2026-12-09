@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /cart.html
+Disallow: /checkout.html
+Disallow: /order-confirmation.html
+Disallow: /search.html
+
+Sitemap: https://kingsandqueensfragrances.com.au/sitemap.xml

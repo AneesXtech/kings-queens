@@ -6,7 +6,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Kings &amp; Queens Fine Fragrances | Australian Haute Parfumerie</title>
   <meta name="description"
-    content="Where Luxury and Elegance Meet in Every Drop. Royal Pure Extract by Kings &amp; Queens Fine Fragrance.">
+    content="Where Luxury and Elegance Meet in Every Drop. Royal Pure Extract by Kings &amp; Queens Fine Fragrances.">
+  <link rel="canonical" href="https://kingsandqueensfragrances.com.au/">
+  <meta property="og:title" content="Kings &amp; Queens Fine Fragrances | Australian Haute Parfumerie">
+  <meta property="og:description" content="Where Luxury and Elegance Meet in Every Drop. Royal Pure Extract by Kings &amp; Queens Fine Fragrances.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kingsandqueensfragrances.com.au/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Kings & Queens Fine Fragrances",
+    "url": "https://kingsandqueensfragrances.com.au/",
+    "logo": "https://kingsandqueensfragrances.com.au/asset/logo.png",
+    "email": "info@kingsandqueensfragrances.com.au",
+    "telephone": "+61 000 000 000",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "AU"
+    }
+  }
+  </script>
   
   <!-- Favicon & App Icons -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -278,13 +298,20 @@
       right: -8px;
       background: var(--gd);
       color: #000;
+      font-family: 'Manrope', sans-serif;
       font-size: 10px;
-      font-weight: 700;
-      width: 17px;
-      height: 17px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center
+      font-weight: 800;
+      line-height: 1;
+      text-align: center;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 4px;
+      border-radius: 99px;
+      box-sizing: border-box;
+      font-variant-numeric: tabular-nums;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .sd {
@@ -4458,7 +4485,7 @@
     .kqh-txt h2::after { content: ""; display: block; width: 180px; height: 12px; margin-top: 14px; background: var(--orn) left center / contain no-repeat; }
     .kqh-txt p { color: #D8CBB0; font-size: 14px; line-height: 1.65; margin-bottom: 20px; }
     @media (max-width: 999px) {
-      .hero { width: 100% !important; aspect-ratio: 2/3 !important; max-height: 85vh !important; min-height: 500px !important; }
+      .hero { width: 100% !important; aspect-ratio: 2/3 !important; max-height: 90vh !important; min-height: 575px !important; }
       .kqh-img { width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
       .kqh::before { background: linear-gradient(180deg, rgba(6,5,4,0.92) 0%, rgba(6,5,4,0.84) 28%, rgba(6,5,4,0.48) 44%, rgba(6,5,4,0) 58%, rgba(6,5,4,0) 84%, rgba(6,5,4,0.68) 100%) !important; }
       .kqh-txt { width: 100% !important; max-width: 100% !important; left: 0; right: 0; top: 0 !important; bottom: auto !important; transform: none !important; text-align: center; padding: 28px 24px 0 !important; }
@@ -4515,7 +4542,7 @@
     }
   
     @media (max-width: 999px) {
-      .hero { width: 100% !important; aspect-ratio: 2/3 !important; max-height: 85vh !important; min-height: 500px !important; }
+      .hero { width: 100% !important; aspect-ratio: 2/3 !important; max-height: 90vh !important; min-height: 575px !important; }
       .hero .sl .kqh-img, .kqh picture img { width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center bottom !important; }
       .kqh::before { background: linear-gradient(180deg, rgba(6,5,4,0.92) 0%, rgba(6,5,4,0.84) 28%, rgba(6,5,4,0.48) 44%, rgba(6,5,4,0) 58%, rgba(6,5,4,0) 84%, rgba(6,5,4,0.68) 100%) !important; }
       .kqh-txt { width: 100% !important; max-width: 100% !important; left: 0; right: 0; top: 0 !important; bottom: auto !important; transform: none !important; text-align: center; padding: 28px 24px 0 !important; }
@@ -4525,24 +4552,42 @@
       .kqh-txt p { font-size: 13.5px; line-height: 1.5; max-width: 330px; margin: 0 auto 14px; }
       .hero-arrow { top: 66% !important; }
     }
+
+    /* Added-to-cart mini notification + confirm markers + review placeholder */
+    .confirm-note { display: inline-block; font-family: 'Manrope', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .04em; color: #F3DFA0; background: rgba(210,169,80,.12); border: 1px dashed rgba(210,169,80,.42); border-radius: 3px; padding: 2px 8px; }
+    .kq-mini-toast { position: fixed; right: 20px; bottom: 24px; width: min(360px, calc(100vw - 32px)); background: linear-gradient(160deg, #1D1509 0%, #0E0A06 100%); border: 1px solid var(--gd); border-radius: 4px; padding: 14px; box-shadow: 0 18px 46px rgba(0,0,0,.85); z-index: 1250; display: none; flex-direction: column; gap: 10px; }
+    .kq-mini-toast.on { display: flex; }
+    .kq-mini-head { display: flex; justify-content: space-between; align-items: center; font-family: 'Manrope', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gd2); }
+    .kq-mini-close { background: none; border: 0; color: var(--mut); font-size: 16px; cursor: pointer; min-width: 32px; min-height: 32px; }
+    .kq-mini-body { display: flex; gap: 12px; align-items: center; }
+    .kq-mini-body img { width: 52px; height: 64px; object-fit: cover; border-radius: 3px; border: 1px solid var(--ln); }
+    .kq-mini-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .kq-mini-actions a { min-height: 40px; padding: 8px 10px; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; border-radius: 2px; border: 1px solid rgba(210,169,80,.48); font-family: 'Manrope', sans-serif; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .kc-ship { padding: 12px 16px; background: rgba(210,169,80,.06); border-bottom: 1px solid var(--ln); font-size: 12px; color: var(--cream); }
+    .kc-ship-bar { position: relative; margin-top: 12px; height: 6px; width: calc(100% - 14px); border-radius: 99px; background: rgba(255,255,255,.14); overflow: visible; }
+    .kc-ship-fill { position: relative; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, #8A5E2B 0%, #D2A950 38%, #FFF2BE 65%, #BC8F45 100%); background-size: 200% 100%; animation: kqShipSheen 2.2s linear infinite; transition: width .7s cubic-bezier(.22, 1, .36, 1); box-shadow: 0 0 10px rgba(226,190,104,.35); }
+    .kc-ship-bus { position: absolute; right: -13px; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; border-radius: 50%; background: #0E0A06; border: 1.5px solid #E2BE68; color: #F6E6AE; display: grid; place-items: center; box-shadow: 0 2px 10px rgba(0,0,0,.65); }
+    .kc-ship-fill.unlocked .kc-ship-bus { background: #E2BE68; color: #090705; }
+    .kc-ship-bus svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes kqShipSheen { 0% { background-position: 200% 0; } 100% { background-position: 0% 0; } }
   </style>
 </head>
 
 <body>
 
-  <div class="ann"><a href="#shop" onclick="tab('him')">ROYAL LUXURY PURE EXTRACT ELEMENTS · DISCOVER KINGS &amp; QUEENS</a></div>
+  <div class="ann"><a href="shop.html">ROYAL LUXURY PURE EXTRACT ELEMENTS · DISCOVER KINGS &amp; QUEENS</a></div>
 
   <div class="hw">
     <header class="hd" id="hd">
       <div class="hd-in">
-        <a href="#" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens"></a>
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens"></a>
         <ul class="nav">
-          <li><a href="#">HOME</a></li>
-          <li><a href="#shop">SHOP</a></li>
-          <li><a href="#shop" onclick="tab('her')">WOMEN</a></li>
-          <li><a href="#shop" onclick="tab('him')">MEN</a></li>
-          <li><a href="#story">ABOUT</a></li>
-          <li><a href="#contact">CONTACT US</a></li>
+          <li><a href="index.html" aria-current="page">HOME</a></li>
+          <li><a href="shop.html">SHOP</a></li>
+          <li><a href="shop.html?c=her">WOMEN</a></li>
+          <li><a href="shop.html?c=him">MEN</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT US</a></li>
         </ul>
         <div class="ics">
           <button class="ib" aria-label="Search" onclick="$('sd').classList.toggle('on');$('sq').focus()"><svg
@@ -4569,7 +4614,7 @@
       </div>
       <div class="mh">
         <button class="bg" aria-label="Menu" onclick="drawer(true)"><i></i><i></i><i></i></button>
-        <a href="#" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens"
+        <a href="index.html" class="logo" aria-label="Kings &amp; Queens"><img src="asset/logo.png" alt="Kings &amp; Queens"
             style="height:58px"></a>
         <div class="ics">
           <button class="ib" aria-label="Search" onclick="drawer(true);setTimeout(()=>$('mq').focus(),300)"><svg
@@ -4594,12 +4639,12 @@
           <circle cx="11" cy="11" r="8" />
           <path d="M21 21l-4.3-4.3" />
         </svg></button></form>
-    <a class="l" href="#" onclick="drawer(false)">HOME</a>
-    <a class="l" href="#shop" onclick="drawer(false)">SHOP</a>
-    <a class="l" href="#shop" onclick="drawer(false);tab('her')">WOMEN</a>
-    <a class="l" href="#shop" onclick="drawer(false);tab('him')">MEN</a>
-    <a class="l" href="#story" onclick="drawer(false)">ABOUT</a>
-    <a class="l" href="#contact" onclick="drawer(false)">CONTACT US</a>
+    <a class="l" href="index.html" onclick="drawer(false)">HOME</a>
+    <a class="l" href="shop.html" onclick="drawer(false)">SHOP</a>
+    <a class="l" href="shop.html?c=her" onclick="drawer(false)">WOMEN</a>
+    <a class="l" href="shop.html?c=him" onclick="drawer(false)">MEN</a>
+    <a class="l" href="about.html" onclick="drawer(false)">ABOUT</a>
+    <a class="l" href="contact.html" onclick="drawer(false)">CONTACT US</a>
     <div class="dr-f">Royal Luxury · Pure Extract Elements
     </div>
   </nav>
@@ -4879,7 +4924,7 @@
               <div class="fs-pn" role="tabpanel" id="fs-p-queens-ruby" aria-labelledby="fs-t-queens-ruby" tabindex="0">
                 <div class="fs-pi">
                   <span class="fs-lb">For her</span>
-                  <p>A fragrance of timeless luxe, mystique and poise. Queen’s Ruby is cut in rich ruby-red glass with a polished silver cap, for the woman who is bold without being loud.</p>
+                  <p>A fragrance of timeless luxe, mystique and poise. Queen’s Ruby is cut in rich ruby-red glass with a gold cap, for the woman who is bold without being loud.</p>
                   <div style="display:flex;gap:12px;align-items:center;">
                     <button class="fs-btn"
                       onclick="addItem('Queen’s Ruby', 120, 'asset/updated images/bottle-queens-ruby.webp', '100ml')">BUY
@@ -4992,7 +5037,7 @@
     <div class="wrap">
       <header class="fh"><small>The Royal Standard</small>
         <h2>Crafted to be remembered.</h2>
-        <p>Patience, craft and a touch of royalty, bottled in Australia for those who refuse mediocrity.</p>
+        <p>Patience, craft and a touch of royalty, bottled in Australia for those who refuse the ordinary.</p>
       </header>
       <div class="ft">
         <article class="fc">
@@ -5345,7 +5390,7 @@
       her: [
         { id: 201, title: "Queen’s Diamond", tag: "For Her", notes: "Luminous Floral · Rare Woods", desc: "A fragrance of royal beauty, strength and grace. Deep royal-blue glass with a gold cap, for the woman who carries calm authority.", img: "asset/updated images/bottle-queens-diamond.webp", price: 120 },
         { id: 203, title: "Queen’s Emerald", tag: "For Her", notes: "Mystic Luxe · Velvety Green", desc: "Timeless luxe, mystique and poise. Glows emerald-green beneath its gold cap, for the woman who is self-assured and mysterious.", img: "asset/updated images/bottle-queens-emerald.webp", price: 120 },
-        { id: 202, title: "Queen’s Ruby", tag: "For Her", notes: "Ruby Rose · Sultry Vanilla", desc: "Rich ruby-red glass with a polished silver cap, for the woman who is bold without being loud. An unforgettable, magnetic presence.", img: "asset/updated images/bottle-queens-ruby.webp", price: 120 }
+        { id: 202, title: "Queen’s Ruby", tag: "For Her", notes: "Ruby Rose · Sultry Vanilla", desc: "Rich ruby-red glass with a gold cap, for the woman who is bold without being loud. An unforgettable, magnetic presence.", img: "asset/updated images/bottle-queens-ruby.webp", price: 120 }
       ]
     };
 
@@ -5433,7 +5478,7 @@
     <div class="fq">
       <div class="fq-s"><small>Questions</small>
         <h2>Frequently Asked Questions</h2>
-        <p>Everything you need to know before you choose your crown.</p><a href="#contact">Still have a question?
+        <p>Everything you need to know before you choose your crown.</p><a href="contact.html">Still have a question?
           Contact us</a>
       </div>
       <div id="fql">
@@ -5487,9 +5532,9 @@
       <div class="ft-brand">
         <img src="asset/logo.png" alt="Kings &amp; Queens" style="height:80px;margin-bottom:18px">
         <b>Email:</b>
-        <p class="v"><a href="mailto:info@kingsandqueensfragrances.co.au">info@kingsandqueensfragrances.co.au</a></p>
+        <p class="v"><a href="mailto:info@kingsandqueensfragrances.com.au">info@kingsandqueensfragrances.com.au</a></p>
         <b>Phone:</b>
-        <p class="v"><a href="tel:+61400000000">+61 000 000 000</a>
+        <p class="v"><a href="tel:+61000000000">+61 000 000 000</a>
         </p>
         <div class="so">
           <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24">
@@ -5513,10 +5558,12 @@
             class="ft-acc-icon">+</span></button>
         <div class="ft-acc-content">
           <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#collection">Our Collection</a></li>
-            <li><a href="#shop" onclick="tab('him')">For Him</a></li>
-            <li><a href="#shop" onclick="tab('her')">For Her</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="shop.html?c=him">For Him</a></li>
+            <li><a href="shop.html?c=her">For Her</a></li>
+            <li><a href="sets.html">Gift Sets</a></li>
+            <li><a href="track-order.html">Track Order</a></li>
           </ul>
         </div>
       </div>
@@ -5527,12 +5574,11 @@
             class="ft-acc-icon">+</span></button>
         <div class="ft-acc-content">
           <ul>
-            <li><a href="#contact" onclick="toast('Free shipping across Australia on orders A$150+')">Shipping &amp;
-                Delivery</a></li>
-            <li><a href="#contact" onclick="toast('Our returns policy will be published before launch.')">Returns &amp; Refunds</a></li>
-            <li><a href="#contact" onclick="toast('Policy coming soon.')">Privacy Policy</a>
-            </li>
-            <li><a href="#contact" onclick="toast('Policy coming soon.')">Terms of Service</a></li>
+            <li><a href="shipping-policy.html">Shipping &amp; Delivery</a></li>
+            <li><a href="refund-policy.html">Returns &amp; Refunds</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="faq.html">FAQ</a></li>
           </ul>
         </div>
       </div>
@@ -5565,13 +5611,14 @@
       <div class="qv-content">
         <div class="qv-sub" id="qvSub">Kings &amp; Queens · Pure Extract</div>
         <h2 class="qv-title" id="qvTitle"></h2>
-        <div class="qv-rating">★ 5.0 / 5</div>
+        <div class="qv-rating" id="qvRating">★ 5.0 / 5</div>
         <div class="qv-prices">
           <span class="qv-price-now" id="qvPriceNow">A$120.00</span>
           <span class="qv-price-old" id="qvPriceOld" style="display:none"></span>
           <span class="qv-price-off" id="qvPriceOff" style="display:none"></span>
         </div>
         <div class="qv-opt-note" id="qvOptNote"></div>
+        <a id="qvFullLink" href="product.html" style="display:inline-block;font-family:'Manrope',sans-serif;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#F3DFA0;text-decoration:underline;text-underline-offset:4px;">View full product details →</a>
         <div class="qv-actions-row">
           <div class="qv-qty">
             <button onclick="qvChangeQty(-1)" aria-label="Decrease quantity">−</button>
@@ -5623,8 +5670,12 @@
 
   <div class="kv" id="kv" onclick="openCart(false)"></div>
   <aside class="kc" id="kc" aria-label="Cart">
-    <div class="kc-h"><span id="kt">Your Cart (1 items)</span><button class="kc-x" aria-label="Close cart"
+    <div class="kc-h"><span id="kt">Your Cart (0 items)</span><button class="kc-x" aria-label="Close cart"
         onclick="openCart(false)">✕</button></div>
+    <div class="kc-ship">
+      <div id="kcShipMsg">Free shipping across Australia on orders A$150+</div>
+      <div class="kc-ship-bar"><div class="kc-ship-fill" id="kcShipFill"></div></div>
+    </div>
     <div class="kc-b">
       <div id="ki"></div>
       <section class="al" id="alSection">
@@ -5655,8 +5706,11 @@
       </div>
       <div class="bk2" id="kb"></div>
 
-      <button class="btn" onclick="checkout()"
-        style="width:100%;font-size:14px;letter-spacing:0.1em;border-radius:4px;padding:15px 24px;">ORDER NOW</button>
+      <div style="display:grid;gap:8px;">
+        <button class="btn" onclick="checkout()"
+          style="width:100%;font-size:14px;letter-spacing:0.1em;border-radius:4px;padding:15px 24px;">ORDER NOW</button>
+        <a href="cart.html" style="text-align:center;font-family:'Manrope',sans-serif;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#F3DFA0;text-decoration:underline;text-underline-offset:4px;padding:4px;">View Full Cart</a>
+      </div>
       <div style="text-align:center;margin-top:12px;">
         <img src="asset/footer payment icon.png"
           alt="Secure Payment Methods: Visa, Mastercard, Amex, Apple Pay, Google Pay"
@@ -5667,28 +5721,11 @@
 
   </div>
 
+  <script src="site-config.js"></script>
+  <script src="products.js"></script>
+  <script src="pages.js"></script>
   <script>
-    const $ = id => document.getElementById(id), CUR = 'A$', STAR = '<svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z"/></svg>';
-    const money = n => CUR + n.toFixed(2);
-    const P = 'asset/';
-    const prods = [
-      { id: 101, tab: 'him', name: 'King’s Gold', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-kings-gold.webp', hover: P + 'updated images/hover-kings-gold.webp', rating: 5, desc: 'Warm, radiant and made to be noticed. Finished in brushed gold with a faceted cap, for the man who leads with quiet confidence.' },
-      { id: 102, tab: 'him', name: 'King’s Silver', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-kings-silver.webp', hover: P + 'updated images/hover-kings-silver.webp', rating: 5, desc: 'Cool, clear and composed. Polished silver glass beneath a faceted cap, for the man who values precision over show.' },
-      { id: 103, tab: 'him', name: 'King’s Bronze', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-kings-bronze.webp', hover: P + 'updated images/hover-kings-bronze.webp', rating: 4.5, desc: 'Deep, warm and grounded. Warm copper-bronze glass for the man with a steady, commanding presence.' },
-      { id: 104, tab: 'him', name: 'Kings Complete Set', price: 360, opt: 'Complete Set', label: 'Complete Set', img: P + 'updated images/Kings Fragrance Set.webp', hover: P + 'updated images/Kings Fragrance Set hover.webp', rating: 5, desc: 'All three 100ml bottles: King’s Gold, King’s Silver, King’s Bronze' },
-      { id: 105, tab: 'him', name: 'Kings Carry-On Spray 3-Pack', price: 75, opt: 'Carry-On 3-Pack', label: 'Carry-On 3-Pack', img: P + 'updated images/Kings Tester Set.webp', hover: '', rating: 5, desc: 'Three 5ml carry-on sprayers: King’s Gold, King’s Silver, King’s Bronze' },
-      { id: 201, tab: 'her', name: 'Queen’s Diamond', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-queens-diamond.webp', hover: P + 'updated images/hover-queens-diamond.webp', rating: 5, desc: 'Royal beauty, strength and grace. Deep royal-blue glass with a gold cap, for the woman who carries herself with calm authority.' },
-      { id: 202, tab: 'her', name: 'Queen’s Ruby', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-queens-ruby.webp', hover: P + 'updated images/hover-queens-ruby.webp', rating: 5, desc: 'Timeless luxe, mystique and poise. Cut in rich ruby-red glass with a polished silver cap, for the woman who is bold without being loud.' },
-      { id: 203, tab: 'her', name: 'Queen’s Emerald', price: 120, opt: '100ml', label: '100ml Bottle', img: P + 'updated images/bottle-queens-emerald.webp', hover: P + 'updated images/hover-queens-emerald.webp', rating: 4.5, desc: 'Timeless luxe, mystique and poise. Emerald-green glass beneath its gold cap, for the woman who is elegant, self-assured and mysterious.' },
-      { id: 204, tab: 'her', name: 'Queens Complete Set', price: 360, opt: 'Complete Set', label: 'Complete Set', img: P + 'updated images/Queens  Fragrance Set.webp', hover: P + 'updated images/queens Fragrance Set hover.webp', rating: 5, desc: 'All three 100ml bottles: Queen’s Diamond, Queen’s Ruby, Queen’s Emerald' },
-      { id: 205, tab: 'her', name: 'Queens Carry-On Spray 3-Pack', price: 75, opt: 'Carry-On 3-Pack', label: 'Carry-On 3-Pack', img: P + 'updated images/Queens Tester Set.webp', hover: '', rating: 5, desc: 'Three 5ml carry-on sprayers: Queen’s Diamond, Queen’s Ruby, Queen’s Emerald' }
-    ];
     let curTab = 'him';
-
-    /* toast, drawer */
-    let tt; function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2500) }
-    function drawer(o) { $('dr').classList.toggle('on', o); $('ov').classList.toggle('on', o); document.body.style.overflow = o ? 'hidden' : '' }
-    addEventListener('scroll', () => $('hd').classList.toggle('sc', scrollY > 40), { passive: true });
 
     /* Single Consolidated Hero Slider Engine with Dots & Touch */
     let heroCur = 0;
@@ -5739,7 +5776,6 @@
       }, 5000);
     }
 
-    // Initialize Hero Dots & Touch Swipe
     (function initHero() {
       const h = $('hero');
       if (!h) return;
@@ -5769,7 +5805,7 @@
       resetHeroTimer();
     })();
 
-    /* collection rail */
+    /* Collection Rail */
     function tab(t) {
       if (curTab === t) return;
       curTab = t;
@@ -5790,23 +5826,29 @@
         render();
       }
     }
+
     function render() {
       const r = $('rail');
+      if (!r) return;
       r.innerHTML = prods.filter(p => p.tab === curTab).map(p => `<article class="cd">
-   <div class="cd-im" onclick="openQv(${p.id})">
-     <img class="img-main" src="${p.img}" alt="${p.name}" loading="lazy">
-     ${p.hover ? `<img class="img-hover" src="${p.hover}" alt="${p.name}" loading="lazy">` : ''}
+   <div class="cd-im">
+     <a href="product.html?id=${p.id}" aria-label="View ${p.name}" style="display:block;width:100%;height:100%;">
+       <img class="img-main" src="${p.img}" alt="${p.name}" loading="lazy">
+       ${p.hover ? `<img class="img-hover" src="${p.hover}" alt="" loading="lazy" aria-hidden="true">` : ''}
+     </a>
    </div>
-   <div class="cd-i"><div class="rt">${STAR}<span>${p.rating.toFixed(1)} / 5</span></div><h3 class="nm" onclick="openQv(${p.id})">${p.name}</h3>
+   <div class="cd-i"><div class="rt">${STAR}<span>${p.rating.toFixed(1)} / 5</span></div><h3 class="nm"><a href="product.html?id=${p.id}">${p.name}</a></h3>
    <span class="cd-lbl">${p.label}</span>
    <div class="pr"><b>${money(p.price)}</b></div>
    <button class="btn" onclick="cardAdd(${p.id})">ADD TO CART <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-left:4px;"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></button></div></article>`).join('');
       r.scrollLeft = 0; arrows();
     }
+
     function cardAdd(id) {
       const p = prods.find(x => x.id === id);
-      if (p) addItem(p.name, p.price, p.img, p.opt);
+      if (p) addItem(p.name, p.price, p.img, p.opt, { id: p.id, openDrawer: true });
     }
+
     function slide(d) {
       const r = $('rail');
       if (!r) return;
@@ -5814,38 +5856,29 @@
       const step = card ? card.offsetWidth + 16 : 280;
       r.scrollBy({ left: d * step, behavior: 'smooth' });
     }
-    function arrows() { const r = $('rail'), p = document.querySelector('.ar.p'), n = document.querySelector('.ar.n'), u = () => { p.disabled = r.scrollLeft < 4; n.disabled = r.scrollLeft + r.clientWidth >= r.scrollWidth - 4 }; r.onscroll = u; u() }
-    addEventListener('resize', arrows);
-    function search(q) {
-      q = (q || '').toLowerCase().trim(); if (!q) return; $('sd').classList.remove('on');
-      const m = prods.find(p => p.name.toLowerCase().replace(/[’']/g, '').includes(q.replace(/[’']/g, '')) || p.tab.includes(q) || (q === 'him' || q === 'men') && p.tab === 'him' || (q === 'her' || q === 'women') && p.tab === 'her');
-      if (m) { tab(m.tab); location.hash = '#shop' } else toast('No fragrance found for “' + q + '”');
+
+    function arrows() {
+      const r = $('rail'), p = document.querySelector('.ar.p'), n = document.querySelector('.ar.n');
+      if (!r || !p || !n) return;
+      const u = () => { p.disabled = r.scrollLeft < 4; n.disabled = r.scrollLeft + r.clientWidth >= r.scrollWidth - 4; };
+      r.onscroll = u; u();
     }
+    addEventListener('resize', arrows);
 
     /* editorial tabs */
     function edTab(i) {
       const sec = document.getElementById('signature');
       if (!sec) return;
-      sec.querySelectorAll('.et button').forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-selected', k === i) });
+      sec.querySelectorAll('.et button').forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-selected', k === i); });
       sec.querySelectorAll('.ep').forEach((p, k) => p.classList.toggle('on', k === i));
       sec.querySelectorAll('.ed-i img').forEach((m, k) => m.classList.toggle('h', k !== i));
     }
 
     /* faq */
     document.querySelectorAll('.fi').forEach(it => it.querySelector('button').onclick = () => {
-      const o = it.classList.contains('on'); document.querySelectorAll('.fi').forEach(x => { x.classList.remove('on'); x.querySelector('button').setAttribute('aria-expanded', 'false') });
-      if (!o) { it.classList.add('on'); it.querySelector('button').setAttribute('aria-expanded', 'true') }
+      const o = it.classList.contains('on'); document.querySelectorAll('.fi').forEach(x => { x.classList.remove('on'); x.querySelector('button').setAttribute('aria-expanded', 'false'); });
+      if (!o) { it.classList.add('on'); it.querySelector('button').setAttribute('aria-expanded', 'true'); }
     });
-
-    /* cart */
-    let cart = [];
-    const upsell = [
-      { name: 'Kings Carry-On Spray 3-Pack', img: P + 'updated images/Kings Tester Set.webp', price: 75, opt: 'Carry-On 3-Pack' },
-      { name: 'Queens Carry-On Spray 3-Pack', img: P + 'updated images/Queens Tester Set.webp', price: 75, opt: 'Carry-On 3-Pack' },
-      { name: 'Queen’s Diamond', img: P + 'updated images/bottle-queens-diamond.webp', price: 120, opt: '100ml' },
-      { name: 'King’s Silver', img: P + 'updated images/bottle-kings-silver.webp', price: 120, opt: '100ml' }
-    ];
-    const bin = '<svg viewBox="0 0 24 24"><path d="M9 3h6l1 2h4v2H4V5h4l1-2zM6 9h12l-1 12H7L6 9z"/></svg>';
 
     /* Trustpilot Review Slider */
     /* Trustpilot Review Slider with Precision Card Snapping & Arrow State */
@@ -5877,13 +5910,10 @@
       }
     });
 
-    /* Scroll reveal animations (Intersection Observer)
-       Every .fade-up element (sections and any inner blocks)
-       is observed, so nothing can stay hidden. The hero is never hidden. */
+    /* Scroll reveal animations */
     document.addEventListener('DOMContentLoaded', () => {
       document.querySelectorAll('section:not(.hero), .bento, .wrap, .rm-tp').forEach(el => el.classList.add('fade-up'));
       const targets = document.querySelectorAll('.fade-up');
-
       const showAll = () => targets.forEach(el => el.classList.add('in-view'));
       if ('IntersectionObserver' in window) {
         const observer = new IntersectionObserver((entries) => {
@@ -5895,7 +5925,6 @@
           });
         }, { threshold: 0.05, rootMargin: '0px 0px -4% 0px' });
         targets.forEach(el => observer.observe(el));
-        // safety net: if anything is still hidden after the page has settled, show it
         window.addEventListener('load', () => setTimeout(() => {
           targets.forEach(el => {
             const r = el.getBoundingClientRect();
@@ -5908,175 +5937,8 @@
       }
     });
 
-
-    /* Shopify-style Mobile Footer Accordion Toggle */
-    function toggleFtAcc(btn) {
-      const content = btn.nextElementSibling;
-      const icon = btn.querySelector('.ft-acc-icon');
-      const isOpen = content.classList.contains('open');
-      content.classList.toggle('open', !isOpen);
-      if (icon) icon.textContent = isOpen ? '+' : '−';
-    }
-
-    function stepUpsell(dir) {
-      const r = $('kr');
-      if (!r) return;
-      const step = r.clientWidth || r.offsetWidth || 300;
-      r.scrollBy({ left: dir * step, behavior: 'smooth' });
-    }
-    function updateUpsellArrows() {
-      const r = $('kr'), prev = $('alPrev'), next = $('alNext');
-      if (!r || !prev || !next) return;
-      const atStart = r.scrollLeft <= 2;
-      const atEnd = r.scrollWidth <= r.clientWidth + 2 || r.scrollLeft + r.clientWidth >= r.scrollWidth - 2;
-      prev.disabled = atStart;
-      next.disabled = atEnd;
-    }
-
-    function renderCart() {
-      const n = cart.reduce((a, i) => a + i.qty, 0), tot = cart.reduce((a, i) => a + i.price * i.qty, 0);
-      $('kt').textContent = `Your Cart (${n} items)`; document.querySelectorAll('.cn').forEach(e => { e.textContent = n; e.style.display = n > 0 ? 'inline-flex' : 'none'; });
-      $('ki').innerHTML = cart.map((i, k) => `<div class="ci"><img src="${i.img}" alt="${i.name}"><div><p>${i.name}</p>
-   <div style="font-size:12px;color:var(--mut);margin-top:4px;">${i.opt}</div></div>
-   <div class="ci-r"><div><b>${money(i.price)}</b></div>
-   <div class="ci-c"><div class="qt"><button aria-label="Less" onclick="qty(${k},-1)">−</button><span>${i.qty}</span><button aria-label="More" onclick="qty(${k},1)">+</button></div><button class="del" aria-label="Remove" onclick="cart.splice(${k},1);renderCart()">${bin}</button></div></div></div>`).join('') || '<p style="text-align:center;padding:40px 0;color:#777">Your cart is empty.</p>';
-      const availUpsell = upsell.map((u, idx) => ({ u, idx })).filter(x => !cart.some(i => i.name === x.u.name));
-      if ($('alSection')) $('alSection').style.display = availUpsell.length ? '' : 'none';
-      const kr = $('kr');
-      if (kr) {
-        kr.innerHTML = availUpsell.map(({ u, idx }) => `
-  <div class="uc">
-    <div class="uc-top">
-      <div class="uc-img-box">
-        <img src="${u.img}" alt="${u.name}">
-      </div>
-      <div class="uc-meta">
-        <p class="uc-title">${u.name}</p>
-        <div class="uc-opt">${u.opt === '100ml' ? '100ml Bottle' : u.opt}</div>
-        <div class="uc-price"><b>${money(u.price)}</b></div>
-      </div>
-    </div>
-    <button class="uc-add-btn" onclick="addUp(${idx})">+ ADD</button>
-  </div>
-`).join('');
-        kr.scrollLeft = 0;
-        kr.onscroll = updateUpsellArrows;
-        updateUpsellArrows();
-      }
-      if ($('ksv')) { $('ksv').textContent = ''; $('ksv').style.display = 'none'; }
-      if ($('ko')) { $('ko').textContent = ''; $('ko').style.display = 'none'; }
-      $('kn').textContent = money(tot);
-      $('kp').textContent = ''; $('kp').style.display = 'none';
-      
-      $('kb').innerHTML = `<div><span>Subtotal</span><span>${money(tot)}</span></div><div><span>Shipping</span><span>Calculated at checkout</span></div>`;
-    }
-    addEventListener('resize', updateUpsellArrows);
-    function qty(k, d) { cart[k].qty += d; if (cart[k].qty < 1) cart.splice(k, 1); renderCart() }
-    function addItem(name, price, img, opt = '100ml') {
-      const m = cart.find(i => i.name === name && i.opt === opt);
-      let newItemId;
-      if (m) {
-        m.qty++;
-        newItemId = m.id;
-      } else {
-        newItemId = Date.now() + Math.random();
-        cart.unshift({ id: newItemId, name, img, opt, price, qty: 1 });
-      }
-      renderCart();
-      openCart(true);
-
-      // Smooth cart badge bounce animation
-      document.querySelectorAll('.cb.cn').forEach(el => {
-        el.classList.remove('pulse');
-        void el.offsetWidth;
-        el.classList.add('pulse');
-      });
-
-      // Highlight the added item in cart
-      setTimeout(() => {
-        const firstItem = document.querySelector('#ki .ci');
-        if (firstItem) {
-          firstItem.classList.add('newly-added');
-        }
-      }, 50);
-    }
-
-    function addUp(k) { const u = upsell[k]; addItem(u.name, u.price, u.img, u.opt) }
-    
-    // Esc key close handler for Quick View & Cart Drawer
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') {
-        closeQv();
-        openCart(false);
-      }
-    });
-
-    function openCart(v) {
-      const kc = $('kc'), kv = $('kv');
-      if (kc) kc.classList.toggle('on', v);
-      if (kv) kv.classList.toggle('on', v);
-      document.body.style.overflow = v ? 'hidden' : '';
-      if (v) setTimeout(updateUpsellArrows, 60);
-    }
-    function checkout() { cart.length ? toast('Online checkout will be connected before launch.') : toast('Your cart is empty.') }
-
-    window.addEventListener('scroll', () => {
-      const btt = document.getElementById('backToTop');
-      if (btt) {
-        btt.classList.toggle('show', window.scrollY > 350);
-      }
-    }, { passive: true });
-
-
-    /* Quick View Logic */
-    let qvCurProduct = null;
-    let qvCurQty = 1;
-
-    function openQv(id) {
-      const p = prods.find(x => x.id === id);
-      if (!p) return;
-      qvCurProduct = p;
-      qvCurQty = 1;
-
-      if ($('qvSub')) $('qvSub').textContent = 'Kings & Queens · ' + p.label;
-      $('qvTitle').textContent = p.name;
-      $('qvImg').src = p.img;
-      $('qvImg').alt = p.name;
-      $('qvQtyVal').textContent = qvCurQty;
-      $('qvPriceNow').textContent = money(p.price);
-      $('qvPriceOld').style.display = 'none';
-      $('qvPriceOld').textContent = '';
-      $('qvPriceOff').style.display = 'none';
-      $('qvPriceOff').textContent = '';
-      if ($('qvOptNote')) $('qvOptNote').textContent = p.desc || '';
-
-      $('qvOverlay').classList.add('active');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeQv() {
-      const ov = $('qvOverlay');
-      if (ov) ov.classList.remove('active');
-      document.body.style.overflow = '';
-    }
-
-    function qvChangeQty(d) {
-      qvCurQty = Math.max(1, qvCurQty + d);
-      $('qvQtyVal').textContent = qvCurQty;
-    }
-
-    function qvAddToCart() {
-      if (!qvCurProduct) return;
-      const p = qvCurProduct;
-      closeQv();
-      for (let i = 0; i < qvCurQty; i++) {
-        addItem(p.name, p.price, p.img, p.opt);
-      }
-    }
-
-    render(); renderCart();
-
-
+    render();
+    renderCart();
   </script>
 
 
